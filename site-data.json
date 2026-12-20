@@ -1,0 +1,266 @@
+{
+  "meta": {
+    "version": 1,
+    "updatedAt": "2026-11-26T12:00:00Z",
+    "siteUrl": "https://nova.tr",
+    "siteName": "Nova Etüt Salonu",
+    "tagline": "Gültepe · Batman",
+    "seoTitle": "Nova Etüt Salonu | Batman Gültepe Sessiz Ders Çalışma Alanı & YKS KPSS LGS Koçluk",
+    "seoDescription": "Batman Gültepe Efa Life'ta geniş bölmeli bireysel çalışma masaları, ergonomik sandalyeler, denetimli mutlak sessizlik, fiber Wi-Fi ve YKS-KPSS-LGS birebir koçluk.",
+    "seoKeywords": "Batman etüt salonu, Gültepe sessiz ders çalışma alanı, Batman YKS KPSS LGS koçluk, Batman ders çalışma salonu, Batman bireysel çalışma masası, Nova Etüt Salonu"
+  },
+  "announcement": {
+    "enabled": true,
+    "badge": "GÜNCEL DUYURU",
+    "text": "Yeni dönem kayıtları devam ediyor · Açılışa özel kontenjanlı üyelik ve ücretsiz tanışma ziyareti için yerinizi ayırtın.",
+    "quotaLabel": "Kalan Sabit Masa Kontenjanı: Sınırlı",
+    "ctaText": "Bilgi Al",
+    "ctaHref": "#tanisma"
+  },
+  "contact": {
+    "contactPerson": "Salon Yönetimi",
+    "phoneDisplay": "0544 641 21 72",
+    "phoneRaw": "+905446412172",
+    "whatsapp": "905446412172",
+    "addressLine1": "Gültepe Mah. Aşık Veysel Bulvarı,",
+    "addressLine2": "Efa Life A Blok Altı, No:49AB",
+    "addressCity": "72070 Merkez / Batman",
+    "mapQuery": "Efa Life Gültepe Aşık Veysel Bulvarı Batman",
+    "googleMapsUrl": "https://www.google.com/maps/search/?api=1&query=Nova+Et%C3%BCt+Salonu+G%C3%BCltepe+Batman",
+    "instagramHandle": "@nova.etutmerkezi",
+    "instagramUrl": "https://www.instagram.com/nova.etutmerkezi/",
+    "hoursLabel": "Salı – Pazar",
+    "hoursRange": "09:00 – 22:00",
+    "openHour": 9,
+    "closeHour": 22,
+    "closedDay": "Mon",
+    "closedDayLabel": "Pazartesi",
+    "closedNote": "Kapalı (Güncel kayıt)",
+    "contactScriptUrl": ""
+  },
+  "hero": {
+    "kicker": "Nova Etüt Salonu · Efa Life A Blok",
+    "titlePrefix": "Yer arama stresi olmadan,",
+    "titleAccent": "kendi masanda",
+    "titleSuffix": "yalnızca sınava odaklan.",
+    "lead": "YKS, KPSS ve LGS hazırlığında kalabalığı dışarıda bırak. Geniş bölmeli çalışma masaları, ergonomik sandalyeler, denetimli mutlak sessizlik ve isteğe bağlı birebir koçluk.",
+    "primaryCta": "Ücretsiz Tanışma Günü Ayırt",
+    "secondaryCta": "Mekânı incele",
+    "highlights": [
+      {
+        "label": "Çalışma Düzeni",
+        "value": "Geniş bölmeli masa & fileli sandalye"
+      },
+      {
+        "label": "Altyapı",
+        "value": "Sınırsız Wi-Fi, priz ve iklimlendirme"
+      },
+      {
+        "label": "Akademik Destek",
+        "value": "Birebir koçluk, rehberlik & deneme"
+      },
+      {
+        "label": "İlk Değerlendirme",
+        "value": "Google Haritalar · 5,0 / 5"
+      }
+    ]
+  },
+  "spaces": [
+    {
+      "id": "salon",
+      "num": "01",
+      "tabLabel": "Bireysel Çalışma Salonu",
+      "image": "assets/nova-salon.jpg",
+      "imageAlt": "Batman Gültepe Nova Etüt Salonu bireysel bölmeli çalışma masaları",
+      "title": "Bireysel Bölmeli Çalışma Alanı",
+      "description": "Yeni açılan, yıpranmamış ekipmanla donatılmış ferah salonumuzda göz yormayan aydınlatma ve dengeli iklimlendirme ile uzun bloklarda odaklan.",
+      "specs": [
+        "Kitap, soru bankası ve tabletin rahatça sığdığı geniş bölmeli masalar",
+        "Bel ve sırt desteği sunan ergonomik fileli çalışma sandalyeleri",
+        "Kesintisiz yüksek hızlı sınırsız Wi-Fi ve erişilebilir masa prizleri",
+        "Düzenli havalandırma, klima ve günlük hijyen standardı"
+      ],
+      "ctaText": "Program ve ücretleri incele",
+      "ctaHref": "#paketler"
+    },
+    {
+      "id": "kocluk",
+      "num": "02",
+      "tabLabel": "Birebir Koçluk & Deneme",
+      "image": "assets/nova-kocluk.jpg",
+      "imageAlt": "Nova Etüt Salonu YKS KPSS LGS birebir sınav koçluğu ve rehberlik odası",
+      "title": "Birebir Koçluk & Deneme Takibi",
+      "description": "Program kurmakta zorlanan veya net artışı için sistematik takip arayan YKS, LGS ve KPSS öğrencileri için somut rehberlik akışı.",
+      "specs": [
+        "Öğrencinin hedefine göre haftalık kişiselleştirilmiş çalışma planı",
+        "Düzenli deneme sınavları ve konu bazlı eksik analizi",
+        "Sınav stratejisi ve zaman yönetimi üzerine birebir görüşmeler",
+        "Talep eden aileler için düzenli veli geri bildirim ve devam takibi"
+      ],
+      "ctaText": "Koçluk paketini planla",
+      "ctaHref": "#paketler"
+    },
+    {
+      "id": "kafeterya",
+      "num": "03",
+      "tabLabel": "Kafeterya, Mescit & Mola",
+      "image": "assets/nova-kafeterya.jpg",
+      "imageAlt": "Nova Etüt Salonu sessiz kafeterya ve mola alanı",
+      "title": "Kafeterya, Mescit ve Mola Alanı",
+      "description": "Çalışma salonunun sessizliğini ve temiz havasını korumanın tek yolu, mola ve içecek ihtiyaçlarını izole bir alanda çözmektir.",
+      "specs": [
+        "Çalışma salonundan tamamen ayrı, sakin kafeterya ve mola köşesi",
+        "Gün boyu kesintisiz çalışma için mescit ve temiz ortak alanlar",
+        "Gültepe Aşık Veysel Bulvarı üzerinde güvenli Efa Life erişimi"
+      ],
+      "ctaText": "Konumu ve yol tarifini gör",
+      "ctaHref": "#konum"
+    }
+  ],
+  "pricing": {
+    "showPrices": false,
+    "hiddenPriceLabel": "Açılışa Özel Kontenjanlı Fiyat",
+    "hiddenPriceSub": "Güncel dönem ücreti ve kalan masa durumu için WhatsApp’tan anında bilgi alın.",
+    "currency": "₺",
+    "examGroups": [
+      { "id": "YKS", "label": "YKS (TYT / AYT)" },
+      { "id": "KPSS", "label": "KPSS" },
+      { "id": "LGS", "label": "LGS" }
+    ],
+    "periods": [
+      { "id": "aylik", "label": "Aylık", "short": "/ ay", "note": "Esnek aylık plan" },
+      { "id": "donemlik", "label": "Dönemlik (3 Ay)", "short": "/ dönem", "note": "Dönemlik avantajlı plan" },
+      { "id": "yillik", "label": "Yıllık (Sezon)", "short": "/ sezon", "note": "Sınav sezonuna kadar sabit kontenjan" }
+    ],
+    "packages": [
+      {
+        "id": "sessiz-salon",
+        "tag": "Bireysel Odaklanma",
+        "name": "Sessiz Salon",
+        "featured": false,
+        "description": "Kendi programıyla çalışan, yalnızca kesintisiz sessizlik ve ergonomik geniş masa arayan adaylar için.",
+        "features": [
+          "Geniş bölmeli bireysel çalışma masası",
+          "Ergonomik fileli sandalye ve masa prizi",
+          "Sınırsız yüksek hızlı fiber Wi-Fi",
+          "İzole kafeterya ve mescit erişimi",
+          "Kontenjanlı, sakin çalışma düzeni"
+        ],
+        "prices": {
+          "aylik": 2500,
+          "donemlik": 6900,
+          "yillik": 18500
+        },
+        "ctaText": "Sessiz Salon Bilgisi Al"
+      },
+      {
+        "id": "kocluk-salon",
+        "tag": "Önerilen · Tam Takip",
+        "name": "Koçluk + Salon",
+        "featured": true,
+        "description": "Hem düzenli sessiz çalışma ortamı hem haftalık birebir koçluk, deneme analizi ve veli takibi isteyenler için.",
+        "features": [
+          "Sessiz Salon paketindeki tüm fiziksel imkânlar",
+          "Haftalık kişiselleştirilmiş çalışma programı",
+          "Düzenli YKS / KPSS / LGS deneme sınavları",
+          "Deneme sonrası konu ve hata analizi",
+          "Talep eden aileler için düzenli veli bilgilendirme"
+        ],
+        "prices": {
+          "aylik": 4200,
+          "donemlik": 11500,
+          "yillik": 31000
+        },
+        "ctaText": "Koçluk + Salon Planla →"
+      },
+      {
+        "id": "deneme-kulubu",
+        "tag": "Sınav Pratiği",
+        "name": "Deneme Kulübü",
+        "featured": false,
+        "description": "Gerçek sınav atmosferinde düzenli deneme çözmek, sıralamasını ve eksik konularını ölçmek isteyenler için.",
+        "features": [
+          "Seçilen sınav grubuna özel güncel deneme takvimi",
+          "Sessiz, gözetmenli gerçek sınav disiplini",
+          "Optik okuma ve ayrıntılı ders/konu net raporu",
+          "Eksik konular için rehberlik değerlendirmesi",
+          "Dışarıdan veya salon üyeliğine ek katılım imkânı"
+        ],
+        "prices": {
+          "aylik": 1200,
+          "donemlik": 3200,
+          "yillik": 8500
+        },
+        "ctaText": "Deneme Takvimini Sor"
+      }
+    ]
+  },
+  "guides": [
+    {
+      "id": "ev-mi-etut-salonu-mu",
+      "category": "Çalışma Stratejisi",
+      "readTime": "3 dk okuma",
+      "title": "Batman’da YKS’ye Hazırlanırken Ev mi Etüt Salonu mu?",
+      "summary": "Evde çalışma rahatlığı neden sık sık dikkat dağınıklığına dönüşür? Sınav yılında mekân seçiminin netlere doğrudan etkisi.",
+      "content": [
+        "Sınava hazırlanan pek çok öğrenci yıla evde çalışma planıyla başlar; ancak birkaç hafta içinde telefon bildirimleri, aile içi rutin sesler ve 'biraz dinlenip başlarım' ertelemeleri günlük verimli çalışma süresini yarı yarıya düşürür.",
+        "Beyin, uyuduğu ve dinlendiği mekânı çalışma alanı olarak ayrıştırmakta zorlanır. Sadece ders çalışmak için gidilen, telefonun sessizde durduğu ve herkesin aynı hedefle masada oturduğu bir etüt salonunda ise odaklanmaya geçiş süresi dakikalara iner.",
+        "Batman’da ücretsiz halk ve belediye kütüphaneleri değerli birer alternatiftir; fakat yoğun sınav aylarında erken saatte yer bulma stresi ve kalabalık saatlerdeki gürültü sürekliliği bozabilir. Kontenjanlı, geniş bölmeli ve ergonomik bir etüt salonu, öğrencinin enerjisini yer aramaya değil doğrudan soru çözümüne saklamasını sağlar.",
+        "Karar verirken tek bir ölçü yeterlidir: Bir hafta boyunca evde kesintisiz kaç saat derin çalışma yapabildiğinizi kaydedin, ardından bir gün etüt salonunda deneyip aradaki farkı kendi gözünüzle ölçün."
+      ]
+    },
+    {
+      "id": "kocluk-ve-deneme-analizi",
+      "category": "Akademik Takip",
+      "readTime": "4 dk okuma",
+      "title": "Birebir Koçluk ve Deneme Analizi Nasıl Fark Yaratır?",
+      "summary": "Çok soru çözmek tek başına net artırmaz. Yanlışların nedenini sınıflandıran sistemli analiz ve haftalık planlama yaklaşımı.",
+      "content": [
+        "YKS, KPSS veya LGS hazırlığında öğrencilerin en sık düştüğü tuzak, yalnızca çözülen toplam soru sayısına odaklanmaktır. Oysa hangi konudan neden yanlış yapıldığı incelenmeden çözülen yüzlerce soru, aynı hataların tekrar etmesine yol açar.",
+        "Etkili bir birebir koçluk süreci, öğrenciye herkese dağıtılan standart bir liste vermek yerine; öğrencinin mevcut net seviyesine, okul/ders yüküne ve dikkat süresine göre gerçekçi bir haftalık plan oluşturur.",
+        "Deneme sınavı asıl değerini sınav bittikten sonra üretir. Boş ve yanlış sorular 'bilgi eksiği', 'dikkat hatası' ve 'zaman yönetimi' şeklinde ayrıldığında, bir sonraki haftanın çalışma önceliği belirsizlikten kurtulur.",
+        "Veliler açısından ise bu sistem; evde sürekli 'ders çalıştın mı?' gerilimi yaşamak yerine, somut veriye dayalı, sakin ve ölçülebilir bir takip zemini oluşturur."
+      ]
+    },
+    {
+      "id": "sessiz-calisma-5-kurali",
+      "category": "Odaklanma Disiplini",
+      "readTime": "3 dk okuma",
+      "title": "Verimli Sessiz Çalışma Ortamının 5 Kuralı",
+      "summary": "Masaya oturduğunuz ilk 15 dakikada dikkati dağıtmadan derin çalışma blokları kurmak için pratik ortam ve davranış ilkeleri.",
+      "content": [
+        "1. Görsel sadeleşme: Masanın üzerinde yalnızca o blokta çalışacağınız kaynak ve kalem bulunmalıdır. Yığılı kitaplar zihinde bitmemiş iş yükü algısı yaratarak odaklanmayı zayıflatır.",
+        "2. Telefonu görüş alanından çıkarmak: Araştırmalar, sessizde olsa dahi masanın üzerinde ters duran bir telefonun bilişsel kapasitenin önemli bir kısmını tükettiğini gösteriyor. Telefon çantada veya dolapta kalmalıdır.",
+        "3. Mola ile çalışma mekânını ayırmak: Yemek, çay-kahve ve sohbet mutlaka çalışma alanının dışındaki kafeterya/mola bölümünde yapılmalıdır. Böylece çalışma masası beyin için yalnızca 'odaklanma' sinyali taşır.",
+        "4. Ergonomi ve ışık dengesi: 6–8 saatlik çalışma günlerinde bel desteği olmayan sert sandalyeler ve dar masalar fiziksel yorgunluğu zihinsel yorgunluğa çevirir. Geniş bölmeli masa ve nefes alan fileli sandalye sürdürülebilirlik sağlar.",
+        "5. Tutarlı bloklar: Rastgele saatler yerine 50 dakika derin odak + 10 dakika ekransız mola ritmi, gün sonunda hem zihni korur hem de ertesi güne istikrarlı başlamanızı sağlar."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "Çalışma saatleriniz nedir? Pazartesi açık mısınız?",
+      "a": "Mevcut çalışma saatlerimiz Salı – Pazar günleri 09:00 – 22:00 arasındadır; güncel kayıtta Pazartesi günleri kapalı görünmektedir. Sınav dönemi saat güncellemeleri için gelmeden önce WhatsApp’tan teyit alabilirsiniz."
+    },
+    {
+      "q": "Kayıt olmadan önce gelip ortamı ve masaları görebilir miyim?",
+      "a": "Evet. Öğrencilerin ve velilerin karar vermeden önce masaları, sandalyeleri ve sessizlik düzenini yerinde görmesini özellikle öneriyoruz. Yukarıdaki ücretsiz tanışma formunu doldurarak veya WhatsApp hattımızdan yazarak uygun bir saat belirleyebilirsiniz."
+    },
+    {
+      "q": "Aylık kayıt olduktan sonra yer bulamama sorunu yaşanır mı?",
+      "a": "Kapasitemizin üzerinde kontrolsüz kayıt almıyoruz. Amacımız öğrencinin erken saatte yer kapma stresi yaşamadan doğrudan dersine odaklanabilmesidir. Sabit masa ve dolap opsiyonları için güncel kontenjanı sorabilirsiniz."
+    },
+    {
+      "q": "İnternet hızı video dersler için yeterli mi, priz var mı?",
+      "a": "Evet. Online video dersler ve dijital soru çözümleri için sınırsız yüksek hızlı internet altyapımız ve çalışma alanlarında tablet/bilgisayar şarjı için erişilebilir prizlerimiz mevcuttur."
+    },
+    {
+      "q": "Koçluk zorunlu mu, yalnızca çalışma salonuna kayıt olabilir miyim?",
+      "a": "Zorunlu değildir. Dilerseniz yalnızca Sessiz Salon üyeliği alabilir; isterseniz birebir koçluk ve deneme sınavı takibini içeren Koçluk + Salon paketimizi veya Deneme Kulübü programımızı seçebilirsiniz."
+    },
+    {
+      "q": "Salon nerede, toplu taşımayla ulaşım kolay mı?",
+      "a": "Gültepe Mahallesi, Aşık Veysel Bulvarı üzerinde Efa Life A Blok Altı, No:49AB adresindeyiz. Bulvar üzerinde yer aldığı için Batman merkezden doğrudan erişim sağlanır."
+    }
+  ]
+}

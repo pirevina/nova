@@ -37,7 +37,7 @@
 
   <style>
     :root{
-      --bg:#EFE3C2; --bg-raised:#FFFDF6; --fg:#271C14; --muted:#6E5D46;
+      --bg:#EFE3C2; --bg-raised:#F5EAD0; --fg:#271C14; --muted:#6E5D46;
       --line:#DBC99A; --teal:#1F6F78; --teal-ink:#F4EFDA; --terracotta:#C1452D; --mustard:#E0A433;
       --font-display:'Bricolage Grotesque',system-ui,sans-serif;
       --font-body:'Karla',system-ui,-apple-system,sans-serif;
@@ -69,12 +69,18 @@
     .btn-line{border-color:var(--fg);color:var(--fg);background:transparent;}
 
     header.site{position:sticky;top:0;z-index:40;background:color-mix(in srgb, var(--bg) 92%, transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line);}
-    .nav-row{display:flex;align-items:center;justify-content:space-between;padding-block:14px;gap:14px;}
-    .logo{display:flex;flex-direction:column;line-height:1;font-family:var(--font-display);font-size:1.3rem;font-weight:800;text-decoration:none;}
-    .logo small{font-family:var(--font-body);font-size:.6rem;letter-spacing:.24em;color:var(--teal);font-weight:700;margin-top:2px;}
-    .head-actions{display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
-    .back-link{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:700;font-size:.84rem;color:var(--muted);padding:7px 12px;border:1px solid var(--line);border-radius:3px;background:var(--bg-raised);}
-    .back-link:hover{color:var(--fg);border-color:var(--fg);}
+    .nav-row{display:flex;align-items:center;justify-content:space-between;padding-block:12px;gap:16px;}
+    .logo{display:inline-flex;align-items:center;text-decoration:none;flex-shrink:0;}
+    .logo-img{height:44px;width:auto;display:block;}
+    @media (max-width:600px){.logo-img{height:38px;}}
+    nav.links{display:flex;gap:24px;font-size:.9rem;font-weight:600;}
+    nav.links a{text-decoration:none;color:var(--muted);}
+    nav.links a:hover{color:var(--fg);}
+    .nav-toggle{display:none;background:none;border:2px solid var(--line);border-radius:6px;padding:8px 10px;color:var(--fg);cursor:pointer;}
+    @media (max-width:900px){ nav.links{display:none;} .nav-toggle{display:block;} }
+    #mobileMenu{display:none;flex-direction:column;gap:4px;padding-bottom:16px;}
+    #mobileMenu.open{display:flex;}
+    #mobileMenu a{padding:10px 4px;text-decoration:none;color:var(--fg);border-top:1px solid var(--line);font-weight:600;}
 
     main{padding:34px 0 72px;}
     .article-card{background:var(--bg-raised);border:1px solid var(--line);border-radius:10px;padding:clamp(26px, 5vw, 56px);box-shadow:0 12px 34px rgba(39,28,20,.06);}
@@ -94,6 +100,17 @@
     .cmp-table th{background:var(--fg);color:#FFFDF6;text-align:left;padding:10px 12px;font-family:var(--font-display);font-size:.82rem;}
     .cmp-table td{padding:10px 12px;border-top:1px solid var(--line);vertical-align:top;}
     .cmp-table tr:nth-child(even) td{background:color-mix(in srgb, var(--bg) 45%, transparent);}
+    @media (max-width:640px){
+      .cmp-table{border:none;display:block;}
+      .cmp-table thead{display:none;}
+      .cmp-table tbody{display:flex;flex-direction:column;gap:12px;}
+      .cmp-table tr{display:block;border:1px solid var(--line);border-radius:8px;padding:12px 14px;background:var(--bg);}
+      .cmp-table tr:nth-child(even) td{background:transparent;}
+      .cmp-table td{display:block;padding:6px 0;border-top:none;}
+      .cmp-table td+td{border-top:1px dashed color-mix(in srgb, var(--line) 80%, transparent);margin-top:4px;padding-top:8px;}
+      .cmp-table td[data-label]::before{content:attr(data-label);display:block;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:3px;}
+      .cmp-table td.win[data-label]::before{color:var(--teal);}
+    }
 
     .refs-box{margin-top:32px;padding-top:18px;border-top:1px solid var(--line);font-size:.84rem;color:var(--muted);}
     .refs-box strong{display:block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:8px;}
@@ -107,6 +124,11 @@
     .foot-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
     .foot-row a{text-decoration:none;opacity:.85;}
     .foot-row a:hover{opacity:1;text-decoration:underline;}
+    .foot-sign{margin-top:18px;padding-top:14px;border-top:1px solid rgba(244,239,218,.16);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.78rem;}
+    .foot-copy{opacity:.7;}
+    .kirkyama-sign{display:inline-flex;align-items:center;gap:8px;opacity:.92;color:#F4EFDA;font-size:.82rem;letter-spacing:.02em;text-decoration:none;transition:opacity .15s ease;}
+    .kirkyama-sign:hover{opacity:1;}
+    .kirkyama-sign img{height:20px;width:auto;display:block;}
   </style>
 </head>
 <body>
@@ -116,12 +138,34 @@
 <header class="site">
   <div class="wrap">
     <div class="nav-row">
-      <a class="logo" href="index.html">NOVA<small>ETÜT SALONU</small></a>
-      <div class="head-actions">
-        <a class="back-link" href="rehber.html">← Tüm Rehberler</a>
-        <a class="back-link" href="index.html">Ana Sayfa</a>
-        <a class="btn btn-solid" href="index.html#iletisim">Koçluk Görüşmesi</a>
+      <a class="logo" href="index.html" aria-label="Nova Etüt Salonu Ana Sayfa">
+        <picture>
+          <source srcset="assets/nova-logo-dark.png" media="(prefers-color-scheme: dark)">
+          <img src="assets/nova-logo.png" alt="Nova Etüt Salonu" class="logo-img">
+        </picture>
+      </a>
+      <nav class="links" aria-label="Ana menü">
+        <a href="kocluk.html">Eğitim Koçluğu</a>
+        <a href="olanaklar.html">Olanaklar</a>
+        <a href="index.html#paketler">Üyelikler</a>
+        <a href="puan-hesaplama.html">Puan Hesapla</a>
+        <a href="rehber.html">Rehber</a>
+        <a href="index.html#iletisim">İletişim</a>
+      </nav>
+      <div style="display:flex;align-items:center;gap:12px;">
+        <a class="btn btn-solid" href="index.html#iletisim">Görüşme Planla</a>
+        <button class="nav-toggle" type="button" aria-label="Menü" aria-expanded="false" id="navToggle">☰</button>
       </div>
+    </div>
+    <div id="mobileMenu">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="kocluk.html">Eğitim Koçluğu</a>
+      <a href="index.html#hikaye">Hikaye</a>
+      <a href="olanaklar.html">Olanaklar</a>
+      <a href="index.html#paketler">Üyelikler</a>
+      <a href="puan-hesaplama.html">Puan Hesaplama Robotu</a>
+      <a href="rehber.html">Çalışma &amp; Sınav Rehberi</a>
+      <a href="index.html#iletisim">İletişim</a>
     </div>
   </div>
 </header>
@@ -142,10 +186,10 @@
             <tr><th>Yaygın (Düşük Verimli) Alışkanlık</th><th>Bilimsel (Yüksek Verimli) Karşılığı</th></tr>
           </thead>
           <tbody>
-            <tr><td>Konuyu defterden 3–4 kez baştan okumak</td><td><strong>Aktif Hatırlama:</strong> Kitabı kapatıp boş kâğıda bildiğini yazmak</td></tr>
-            <tr><td>Önemli yerleri fosforlu kalemle boyamak</td><td><strong>Kendini Test Etme:</strong> Konu bitmeden soru/deneme çözmek</td></tr>
-            <tr><td>Tek günde 5 saat aynı derse gömülmek</td><td><strong>Aralıklı Tekrar:</strong> 1., 3., 7. ve 30. günlerde kısa tekrarlar</td></tr>
-            <tr><td>Aynı tip 30 soruyu art arda çözmek</td><td><strong>Karma Çalışma (Interleaving):</strong> Farklı soru tiplerini karıştırmak</td></tr>
+            <tr><td data-label="Yaygın Alışkanlık">Konuyu defterden 3–4 kez baştan okumak</td><td class="win" data-label="Bilimsel Karşılığı"><strong>Aktif Hatırlama:</strong> Kitabı kapatıp boş kâğıda bildiğini yazmak</td></tr>
+            <tr><td data-label="Yaygın Alışkanlık">Önemli yerleri fosforlu kalemle boyamak</td><td class="win" data-label="Bilimsel Karşılığı"><strong>Kendini Test Etme:</strong> Konu bitmeden soru/deneme çözmek</td></tr>
+            <tr><td data-label="Yaygın Alışkanlık">Tek günde 5 saat aynı derse gömülmek</td><td class="win" data-label="Bilimsel Karşılığı"><strong>Aralıklı Tekrar:</strong> 1., 3., 7. ve 30. günlerde kısa tekrarlar</td></tr>
+            <tr><td data-label="Yaygın Alışkanlık">Aynı tip 30 soruyu art arda çözmek</td><td class="win" data-label="Bilimsel Karşılığı"><strong>Karma Çalışma (Interleaving):</strong> Farklı soru tiplerini karıştırmak</td></tr>
           </tbody>
         </table>
 
@@ -175,7 +219,7 @@
 
         <div class="art-pager">
           <a class="btn btn-line" href="woop-ve-surec-hedefi-ile-ertelemeyi-yenmek.html">Sonraki Yazı: WOOP &amp; Hedef Belirleme →</a>
-          <a class="btn btn-teal" href="index.html#kocluk">Eğitim Koçumuzla Planla</a>
+          <a class="btn btn-teal" href="kocluk.html">Eğitim Koçumuzla Planla</a>
         </div>
       </div>
     </article>
@@ -188,9 +232,20 @@
       <span><strong>Nova Etüt Salonu</strong> · Gültepe Mah. Aşık Veysel Bulvarı, Efa Life A Blok Altı, Batman</span>
       <div style="display:flex;gap:18px;flex-wrap:wrap;">
         <a href="index.html">Ana Sayfa</a>
-        <a href="rehber.html">Tüm Rehberler</a>
-        <a href="puan-hesaplama.html">Puan Hesaplama</a>
+        <a href="kocluk.html">Eğitim Koçluğu</a>
+        <a href="olanaklar.html">Olanaklar</a>
+        <a href="index.html#paketler">Üyelikler</a>
+        <a href="puan-hesaplama.html">Puan Hesaplama Robotu</a>
+        <a href="rehber.html">Çalışma &amp; Sınav Rehberi</a>
+        <a href="index.html#iletisim">İletişim</a>
       </div>
+    </div>
+    <div class="foot-sign">
+      <span class="foot-copy">© 2026 Nova Etüt Salonu · Tüm hakları saklıdır.</span>
+      <a class="kirkyama-sign" href="https://kirkyama.uk" target="_blank" rel="noopener noreferrer" aria-label="kırkyama. özenle sunar.">
+        <img src="assets/kirkyama-badge.png" alt="kırkyama." />
+        <span>özenle sunar.</span>
+      </a>
     </div>
   </div>
 </footer>
@@ -203,6 +258,20 @@
     var max = d.scrollHeight - window.innerHeight;
     bar.style.width = (max > 0 ? Math.min(100, Math.max(0, (window.scrollY / max) * 100)) : 0).toFixed(1) + '%';
   }, { passive: true });
+  var toggle = document.getElementById('navToggle');
+  var menu = document.getElementById('mobileMenu');
+  if(toggle && menu){
+    toggle.addEventListener('click', function(){
+      var open = menu.classList.toggle('open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
+    menu.querySelectorAll('a').forEach(function(a){
+      a.addEventListener('click', function(){
+        menu.classList.remove('open');
+        toggle.setAttribute('aria-expanded', 'false');
+      });
+    });
+  }
 })();
 </script>
 </body>

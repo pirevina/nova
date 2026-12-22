@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "updatedAt": "2026-12-21T01:45:00+03:00",
+    "updatedAt": "2026-12-22T16:46:10.752Z",
     "siteUrl": "https://novaetut.com",
     "siteName": "Nova Etüt Salonu",
     "tagline": "Gültepe · Batman"
@@ -142,8 +142,14 @@
   "contact": {
     "hoursTitle": "Salı – Pazar, 09:00 – 22:00",
     "hoursRows": [
-      ["Pazartesi", "Kapalı"],
-      ["Salı – Pazar", "09:00 – 22:00"]
+      [
+        "Pazartesi",
+        "Kapalı"
+      ],
+      [
+        "Salı – Pazar",
+        "09:00 – 22:00"
+      ]
     ],
     "addressLines": [
       "Gültepe Mah. Aşık Veysel Bulvarı,",
@@ -272,7 +278,11 @@
       "readTime": "5 dk okuma",
       "title": "Altını Çizmek Neden İşe Yaramıyor? Bilimin Kanıtladığı 4 Çalışma Yöntemi",
       "summary": "Defteri üç kez okuyup renkli kalemle çizmek size konuyu bildiğinizi hissettirir; ama sınavda kalem durur. “Yetkinlik yanılsaması” tuzağını nasıl aşarsınız?",
-      "tags": ["Aktif Hatırlama", "Aralıklı Tekrar", "YKS · KPSS · LGS"],
+      "tags": [
+        "Aktif Hatırlama",
+        "Aralıklı Tekrar",
+        "YKS · KPSS · LGS"
+      ],
       "isStaticBuilt": true,
       "lead": "Amerikan Psikoloji Derneği (APS) bünyesinde yapılan en kapsamlı öğrenme meta-analizinde (Dunlosky ve ark.), öğrencilerin en sık kullandığı üç yöntem — tekrar okuma, altını çizme ve özet çıkarma — verimlilik sıralamasında en alt sırada yer aldı.",
       "sections": [],
@@ -287,7 +297,11 @@
       "readTime": "4 dk okuma",
       "title": "Sadece Hayal Kurmak Enerjiyi Düşürür: WOOP ve Süreç Hedefi ile Ertelemeyi Yenmek",
       "summary": "“Bu yıl kesin kazanacağım” demek neden masaya oturmaya yetmiyor? New York ve Hamburg Üniversitelerinde geliştirilen WOOP protokolü ertelemeyi nasıl çözer?",
-      "tags": ["WOOP Yöntemi", "Erteleme", "Süreç Hedefi"],
+      "tags": [
+        "WOOP Yöntemi",
+        "Erteleme",
+        "Süreç Hedefi"
+      ],
       "isStaticBuilt": true,
       "lead": "",
       "sections": [],
@@ -302,7 +316,11 @@
       "readTime": "4 dk okuma",
       "title": "Evde Neden Odaklanamıyoruz? Çalışma Mekânı Sınırı ve Sınav Kaygısını Yönetmek",
       "summary": "Aynı odada hem uyuyup hem ders çalışmaya çalışmak beyni nasıl yorar? İngiltere, Fransa ve Almanya sınav psikolojisi rehberlerinden somut çözümler.",
-      "tags": ["Mekân Sınırı", "Sınav Kaygısı", "Uyku & Bellek"],
+      "tags": [
+        "Mekân Sınırı",
+        "Sınav Kaygısı",
+        "Uyku & Bellek"
+      ],
       "isStaticBuilt": true,
       "lead": "",
       "sections": [],
@@ -317,12 +335,34 @@
       "readTime": "4 dk okuma",
       "title": "Sınava Hazırlanan Gence Baskı Değil, Sistem Kurmak: Veliler İçin 5 Somut İlke",
       "summary": "“Bugün kaç soru çözdün?” sorusu iyi niyetlidir ama çoğu evde iletişimi kilitler. Veliler sınav sürecinde nasıl gerçek ve sakin destek olabilir?",
-      "tags": ["YKS & LGS Velileri", "İletişim", "Koçluk Sistemi"],
+      "tags": [
+        "YKS & LGS Velileri",
+        "İletişim",
+        "Koçluk Sistemi"
+      ],
       "isStaticBuilt": true,
       "lead": "",
       "sections": [],
       "calloutTitle": "",
       "calloutText": "",
+      "references": []
+    },
+    {
+      "slug": "nasil-ders-calisilir-lgs-ogrencileri-icin-odakli-ve-surdurulebilir-rehber",
+      "categoryKey": "ogrenme",
+      "categoryLabel": "Öğrenme Bilimi",
+      "readTime": "4 dk okuma",
+      "title": "Nasıl Ders Çalışılır? LGS Öğrencileri İçin Odaklı ve Sürdürülebilir Rehber",
+      "summary": "LGS öğrencileri için 50-10 blok çalışma, aktif konu tekrarı, branş stratejileri, yanlış defteri ve deneme analiziyle netleri kalıcı artıran rehber.",
+      "tags": [
+        "LGS",
+        "Çalışma Stratejisi"
+      ],
+      "isStaticBuilt": true,
+      "lead": "LGS hazırlığında fark yaratan şey, saatlerce sayfa çevirmek değil; okuduğunu doğru yorumlamak, dikkat hatalarını azaltmak ve okul müfredatını koparmadan tekrar etmektir. Kısa ve düzenli bloklarla kurulan bir sistem, hem sınav stresini düşürür hem de netleri kalıcı olarak yukarı taşır.\n1. Blok Çalışma ve Dikkat Yönetimi\n2. sınıfta ders temposunu korumanın en pratik yolu günü 50 dakika odak + 10 dakika mola gibi net dilimlere bölmektir.\n• Mola gerçekten dinlendirsin: Molada kısa video akışlarına girmek zihni yorar. Su içmek, ayağa kalkmak veya pencereden uzağa bakmak yeni bloğa daha temiz başlamanızı sağlar.\n• Masayı sadeleştirin: Yalnızca o an çalışacağınız dersin kaynağı, kalem ve defteri masada kalsın. Telefonu başka odada ya da kapalı bir kutuda tutmak odak süresini belirgin şekilde artırır.\n2. LGS Odaklı Konu Çalışması\nLGS'de ezberden çok kavram ilişkisi ve uygulama istenir. Konu çalışmasını pasif okumaktan çıkarın:\n• Kapat-anlat tekniği: Bir konuyu bitirdikten sonra kitabı kapatıp kendi cümlelerinizle özetleyin. Tıkandığınız yer, gerçek eksiğinizdir.\n• Temelden yeni nesile geçiş: Önce kazanımı pekiştiren temel sorular çözün, ardından tablo-grafik ve uzun paragraf içeren yeni nesil sorulara geçin.\n• Formül ve kural kartları: Matematik formüllerini, fen kavramlarını ve Türkçe dil bilgisi püf noktalarını tek sayfalık özetlerde toplayın.\n3. Branşlara Göre Kısa Strateji\n• Türkçe: Öncelikli odak paragraf hızı, çeldirici analizi ve dil bilgisi tekrarıdır. En sık yapılan hata şıkları okumadan ilk \"makul\" seçeneğe yönelmektir.\n• Matematik: Öncelikli odak işlem doğruluğu ve okuduğunu modele çevirmedir. En sık yapılan hata konu eksiği varken doğrudan zor denemelere yüklenmektir.\n• Fen Bilimleri: Öncelikli odak deney mantığı, değişkenler ve grafik yorumudur. En sık yapılan hata tanım ezberleyip neden-sonuç bağını atlamaktır.\n• İnkılap / Din / İngilizce: Öncelikli odak düzenli kelime-kavram tekrarı ve kısa branş taramasıdır. En sık yapılan hata sınav yaklaşınca \"nasıl olsa kolay\" deyip ihmal etmektir.\n4. Yanlış Defteri ve Deneme Analizi\nNet artışının en kestirme yolu yeni soru bankası yığmak değil, aynı hatayı tekrarlamamaktır.\n• Her yanlışı yazmayın: Sadece gerçekten çözemediğiniz ya da şans eseri doğru yaptığınız soruların \"nerede takıldım?\" notunu tutun.\n• Haftalık geri dönüş: Haftada bir gün biriken yanlışları yeniden çözün. Üst üste iki kez doğru yaptığınız soruyu defterden eleyin.\n• Deneme karnesini parçalayın: Toplam puana değil; hangi soru tipinde süre kaybettiğinize ve hangi kazanımda boş bıraktığınıza bakın.\n5. Tekrar Takvimi ve Uyku Dengesi\nYeni konular ilerledikçe ilk dönem konularının silinmesi normaldir. Günlük plana 15-25 dakikalık sabit tekrar eklemek, denemelerdeki sürpriz düşüşleri engeller. Uyku düzenini korumak da en az soru çözmek kadar önemlidir; uykusuzluk LGS'de doğrudan okuma hızını ve dikkati düşürür.",
+      "sections": [],
+      "calloutTitle": "Nova Etüt’te Pratik Uygulama",
+      "calloutText": "Nova Etüt Salonu’nda çalışma düzeni 50 dakika kapalı kapı odak ve 10 dakika mola bloklarıyla ilerler; telefon ve dikkat dağıtıcılar seans başında kenara alınır. Her gün 10:00–22:00 saatleri arasındaki sessiz ortamda yanlış defteri ve düzenli tekrar alışkanlığını birlikte oturtabilirsiniz.",
       "references": []
     }
   ]

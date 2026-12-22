@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "updatedAt": "2026-12-22T17:19:44.182Z",
+    "updatedAt": "2026-12-22T17:26:11.291Z",
     "siteUrl": "https://novaetut.com",
     "siteName": "Nova Etüt Salonu",
     "tagline": "Gültepe · Batman"
@@ -359,8 +359,37 @@
         "Çalışma Stratejisi"
       ],
       "isStaticBuilt": true,
-      "lead": "LGS hazırlığında fark yaratan şey, saatlerce sayfa çevirmek değil; okuduğunu doğru yorumlamak, dikkat hatalarını azaltmak ve okul müfredatını koparmadan tekrar etmektir. Kısa ve düzenli bloklarla kurulan bir sistem, hem sınav stresini düşürür hem de netleri kalıcı olarak yukarı taşır.\n1. Blok Çalışma ve Dikkat Yönetimi\n2. sınıfta ders temposunu korumanın en pratik yolu günü 50 dakika odak + 10 dakika mola gibi net dilimlere bölmektir.\n• Mola gerçekten dinlendirsin: Molada kısa video akışlarına girmek zihni yorar. Su içmek, ayağa kalkmak veya pencereden uzağa bakmak yeni bloğa daha temiz başlamanızı sağlar.\n• Masayı sadeleştirin: Yalnızca o an çalışacağınız dersin kaynağı, kalem ve defteri masada kalsın. Telefonu başka odada ya da kapalı bir kutuda tutmak odak süresini belirgin şekilde artırır.\n2. LGS Odaklı Konu Çalışması\nLGS'de ezberden çok kavram ilişkisi ve uygulama istenir. Konu çalışmasını pasif okumaktan çıkarın:\n• Kapat-anlat tekniği: Bir konuyu bitirdikten sonra kitabı kapatıp kendi cümlelerinizle özetleyin. Tıkandığınız yer, gerçek eksiğinizdir.\n• Temelden yeni nesile geçiş: Önce kazanımı pekiştiren temel sorular çözün, ardından tablo-grafik ve uzun paragraf içeren yeni nesil sorulara geçin.\n• Formül ve kural kartları: Matematik formüllerini, fen kavramlarını ve Türkçe dil bilgisi püf noktalarını tek sayfalık özetlerde toplayın.\n3. Branşlara Göre Kısa Strateji\n• Türkçe: Öncelikli odak paragraf hızı, çeldirici analizi ve dil bilgisi tekrarıdır. En sık yapılan hata şıkları okumadan ilk \"makul\" seçeneğe yönelmektir.\n• Matematik: Öncelikli odak işlem doğruluğu ve okuduğunu modele çevirmedir. En sık yapılan hata konu eksiği varken doğrudan zor denemelere yüklenmektir.\n• Fen Bilimleri: Öncelikli odak deney mantığı, değişkenler ve grafik yorumudur. En sık yapılan hata tanım ezberleyip neden-sonuç bağını atlamaktır.\n• İnkılap / Din / İngilizce: Öncelikli odak düzenli kelime-kavram tekrarı ve kısa branş taramasıdır. En sık yapılan hata sınav yaklaşınca \"nasıl olsa kolay\" deyip ihmal etmektir.\n4. Yanlış Defteri ve Deneme Analizi\nNet artışının en kestirme yolu yeni soru bankası yığmak değil, aynı hatayı tekrarlamamaktır.\n• Her yanlışı yazmayın: Sadece gerçekten çözemediğiniz ya da şans eseri doğru yaptığınız soruların \"nerede takıldım?\" notunu tutun.\n• Haftalık geri dönüş: Haftada bir gün biriken yanlışları yeniden çözün. Üst üste iki kez doğru yaptığınız soruyu defterden eleyin.\n• Deneme karnesini parçalayın: Toplam puana değil; hangi soru tipinde süre kaybettiğinize ve hangi kazanımda boş bıraktığınıza bakın.\n5. Tekrar Takvimi ve Uyku Dengesi\nYeni konular ilerledikçe ilk dönem konularının silinmesi normaldir. Günlük plana 15-25 dakikalık sabit tekrar eklemek, denemelerdeki sürpriz düşüşleri engeller. Uyku düzenini korumak da en az soru çözmek kadar önemlidir; uykusuzluk LGS'de doğrudan okuma hızını ve dikkati düşürür.",
-      "sections": [],
+      "lead": "LGS hazırlığında fark yaratan şey, saatlerce sayfa çevirmek değil okuduğunu doğru yorumlamak, dikkat hatalarını azaltmak ve okul müfredatını koparmadan tekrar etmektir. Kısa ve düzenli bloklarla kurulan bir sistem, hem sınav stresini düşürür hem de netleri kalıcı olarak yukarı taşır.",
+      "sections": [
+        {
+          "heading": "Blok Çalışma ve Dikkat Yönetimi",
+          "paragraphs": [
+            "8. sınıfta ders temposunu korumanın en pratik yolu günü 50 dakika odak + 10 dakika mola gibi net dilimlere bölmektir.\n• Mola gerçekten dinlendirsin: Molada kısa video akışlarına girmek zihni yorar. Su içmek, ayağa kalkmak veya pencereden uzağa bakmak yeni bloğa daha temiz başlamanızı sağlar.\n• Masayı sadeleştirin: Yalnızca o an çalışacağınız dersin kaynağı, kalem ve defteri masada kalsın. Telefonu başka odada ya da kapalı bir kutuda tutmak odak süresini belirgin şekilde artırır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "LGS Odaklı Konu Çalışması",
+          "paragraphs": [
+            "LGS'de ezberden çok kavram ilişkisi ve uygulama istenir. Konu çalışmasını pasif okumaktan çıkarın:\n• Kapat-anlat tekniği: Bir konuyu bitirdikten sonra kitabı kapatıp kendi cümlelerinizle özetleyin. Tıkandığınız yer, gerçek eksiğinizdir.\n• Temelden yeni nesile geçiş: Önce kazanımı pekiştiren temel sorular çözün, ardından tablo-grafik ve uzun paragraf içeren yeni nesil sorulara geçin.\n• Formül ve kural kartları: Matematik formüllerini, fen kavramlarını ve Türkçe dil bilgisi püf noktalarını tek sayfalık özetlerde toplayın."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Yanlış Defteri ve Deneme Analizi",
+          "paragraphs": [
+            "Net artışının en kestirme yolu yeni soru bankası yığmak değil, aynı hatayı tekrarlamamaktır.\n• Her yanlışı yazmayın: Sadece gerçekten çözemediğiniz ya da şans eseri doğru yaptığınız soruların \"nerede takıldım?\" notunu tutun.\n• Haftalık geri dönüş: Haftada bir gün biriken yanlışları yeniden çözün. Üst üste iki kez doğru yaptığınız soruyu defterden eleyin.\n• Deneme karnesini parçalayın: Toplam puana değil; hangi soru tipinde süre kaybettiğinize ve hangi kazanımda boş bıraktığınıza bakın."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tekrar Takvimi ve Uyku Dengesi",
+          "paragraphs": [
+            "Yeni konular ilerledikçe ilk dönem konularının silinmesi normaldir. Günlük plana 15–25 dakikalık sabit tekrar eklemek, denemelerdeki sürpriz düşüşleri engeller. Uyku düzenini korumak da en az soru çözmek kadar önemlidir; uykusuzluk LGS'de doğrudan okuma hızını ve dikkati düşürür."
+          ],
+          "bullets": []
+        }
+      ],
       "calloutTitle": "Nova Etüt’te Pratik Uygulama",
       "calloutText": "Nova Etüt Salonu’nda çalışma düzeni 50 dakika kapalı kapı odak ve 10 dakika mola bloklarıyla ilerler; telefon ve dikkat dağıtıcılar seans başında kenara alınır. Her gün 10:00–22:00 saatleri arasındaki sessiz ortamda yanlış defteri ve düzenli tekrar alışkanlığını birlikte oturtabilirsiniz.",
       "references": []

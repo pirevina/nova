@@ -139,6 +139,7 @@
     [hidden]{display:none!important;}
     .wrap{max-width:1120px;margin:0 auto;padding-left:max(22px, env(safe-area-inset-left,0px));padding-right:max(22px, env(safe-area-inset-right,0px));}
     .sec{padding-block:76px;}
+    @media (max-width:600px){.sec{padding-block:52px;}}
     .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin:0;}
     .eyebrow::before{content:"";width:18px;height:2px;background:var(--mustard);display:inline-block;}
     .lead{color:var(--muted);font-size:1.08rem;max-width:62ch;}
@@ -161,6 +162,7 @@
     nav.links a:hover{color:var(--fg);}
     .nav-toggle{display:none;background:none;border:2px solid var(--line);border-radius:6px;padding:8px 10px;color:var(--fg);cursor:pointer;}
     @media (max-width:900px){ nav.links{display:none;} .nav-toggle{display:block;} }
+    @media (max-width:600px){ header.site .btn{padding:8px 12px;font-size:.78rem;white-space:nowrap;} }
     #mobileMenu{display:none;flex-direction:column;gap:4px;padding-bottom:16px;}
     #mobileMenu.open{display:flex;}
     #mobileMenu a{padding:10px 4px;text-decoration:none;color:var(--fg);border-top:1px solid var(--line);font-weight:600;}
@@ -203,7 +205,7 @@
     .ex-calc-link{color:var(--teal);font-weight:700;text-decoration:none;font-size:.82rem;}
     .ex-calc-link:hover{text-decoration:underline;}
     .ex-cd-grid{display:grid;grid-template-columns:repeat(4,minmax(64px,1fr));gap:8px;flex-shrink:0;}
-    @media (max-width:600px){.ex-cd-grid{width:100%;}}
+    @media (max-width:600px){.ex-cd-grid{width:100%;grid-template-columns:repeat(4,minmax(0,1fr));} .ex-cell{padding:8px 4px;}}
     .ex-cell{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px 12px;text-align:center;}
     .ex-cell strong{display:block;font-family:var(--font-display);font-size:clamp(1.25rem,2.6vw,1.65rem);font-weight:700;line-height:1.1;color:var(--terracotta);font-variant-numeric:tabular-nums;}
     .ex-cell span{display:block;font-size:.66rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:3px;}
@@ -288,7 +290,18 @@
     table.hours tr:last-child td{border-bottom:1px solid var(--line);}
     table.hours td:last-child{text-align:right;color:var(--muted);}
     .copy-row{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;}
-    .copy-btn{background:transparent;border:1px solid var(--line);color:var(--fg);padding:5px 12px;font-size:.78rem;cursor:pointer;border-radius:3px;}
+    .copy-btn{background:transparent;border:1px solid var(--line);color:var(--fg);padding:5px 12px;font-size:.78rem;cursor:pointer;border-radius:3px;white-space:nowrap;}
+    @media (max-width:540px){
+      .copy-row{flex-wrap:nowrap;gap:6px;}
+      .copy-row > span{font-size:.86rem;white-space:nowrap;}
+      .copy-btn{padding:5px 8px;font-size:.72rem;}
+      .hm-cta-row .btn{flex:1 1 auto;justify-content:center;padding:12px 14px;font-size:.86rem;}
+    }
+    @media (max-width:380px){
+      .copy-row{gap:4px;}
+      .copy-row > span{font-size:.78rem;}
+      .copy-btn{padding:4px 6px;font-size:.66rem;}
+    }
     .map-embed{margin-top:0;border:1px solid var(--line);border-radius:3px;overflow:hidden;height:100%;min-height:252px;background:var(--bg-raised);}
     .map-embed iframe{width:100%;height:100%;border:0;display:block;}
     @media (max-width:800px){
@@ -391,8 +404,7 @@
     footer p, footer li{font-size:.92rem;opacity:.9;}
     footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;}
     .fine{border-top:1px solid rgba(244,239,218,.2);margin-top:32px;padding-top:16px;font-size:.78rem;opacity:.6;}
-    .foot-sign{margin-top:32px;padding-top:16px;border-top:1px solid rgba(244,239,218,.18);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;font-size:.78rem;}
-    .foot-copy{opacity:.7;}
+    .foot-sign{margin-top:24px;display:flex;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:wrap;font-size:.78rem;}
     .kirkyama-sign{display:inline-flex;align-items:center;gap:8px;opacity:.92;color:#F4EFDA;font-size:.82rem;letter-spacing:.02em;text-decoration:none;transition:opacity .15s ease;}
     .kirkyama-sign:hover{opacity:1;}
     .kirkyama-sign img{height:22px;width:auto;display:block;}
@@ -967,6 +979,7 @@
           <li><a href="olanaklar.html">Olanaklar</a></li>
           <li><a href="puan-hesaplama.html">Puan Hesaplama Robotu</a></li>
           <li><a href="rehber.html">Çalışma &amp; Sınav Rehberi</a></li>
+          <li><a href="kvkk.html">KVKK</a></li>
         </ul>
       </div>
       <div>
@@ -975,7 +988,6 @@
       </div>
     </div>
     <div class="foot-sign">
-      <span class="foot-copy">© <span id="yr">2026</span> Nova Etüt Salonu — Gültepe Mahallesi, Efa Life A Blok, Batman</span>
       <a class="kirkyama-sign" href="https://kirkyama.uk/tr" target="_blank" rel="noopener noreferrer" aria-label="kırkyama. özenle sunar.">
         <img src="assets/kirkyama-badge.png" alt="kırkyama." />
         <span>özenle sunar.</span>
@@ -2345,7 +2357,8 @@
 
     function pad(n){ return (n < 10 ? '0' : '') + n; }
     function update(){
-      var info = EXAMS[active] || EXAMS.yks;
+      var info = EXAMS[active] || EXAMS.yks || EXAMS[Object.keys(EXAMS)[0]];
+      if(!info) return;
       var diff = Math.max(0, new Date(info.target).getTime() - Date.now());
       var totalSec = Math.floor(diff / 1000);
       var days = Math.floor(totalSec / 86400);
@@ -2358,23 +2371,152 @@
       sEl.textContent = pad(secs);
     }
 
-    document.querySelectorAll('#exCountdownPills .ex-pill').forEach(function(btn){
-      btn.addEventListener('click', function(){
-        active = btn.getAttribute('data-ex') || 'yks';
-        document.querySelectorAll('#exCountdownPills .ex-pill').forEach(function(b){
-          var on = (b === btn);
-          b.classList.toggle('active', on);
-          b.setAttribute('aria-selected', String(on));
+    function bindExamPills(){
+      document.querySelectorAll('#exCountdownPills .ex-pill').forEach(function(btn){
+        btn.addEventListener('click', function(){
+          active = btn.getAttribute('data-ex') || 'yks';
+          document.querySelectorAll('#exCountdownPills .ex-pill').forEach(function(b){
+            var on = (b === btn);
+            b.classList.toggle('active', on);
+            b.setAttribute('aria-selected', String(on));
+          });
+          var info = EXAMS[active] || EXAMS.yks || EXAMS[Object.keys(EXAMS)[0]];
+          if(info){
+            if(lblEl) lblEl.textContent = info.label;
+            if(calcEl) calcEl.href = info.calc;
+          }
+          update();
         });
-        var info = EXAMS[active] || EXAMS.yks;
-        if(lblEl) lblEl.textContent = info.label;
-        if(calcEl) calcEl.href = info.calc;
-        update();
       });
-    });
+    }
+    bindExamPills();
 
     update();
     setInterval(update, 1000);
+
+    function esc(s){
+      return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    fetch('site-data.json?v=' + Date.now())
+      .then(function(r){ return r.ok ? r.json() : null; })
+      .then(function(data){
+        if(!data) return;
+        // 1. Hero & Banner Slides
+        if(data.hero){
+          var h1 = document.querySelector('#top .hero-head h1');
+          var hp = document.querySelector('#top .hero-head p');
+          if(h1 && data.hero.title) h1.textContent = data.hero.title;
+          if(hp && data.hero.lead) hp.textContent = data.hero.lead;
+          if(Array.isArray(data.hero.slides)){
+            var slideEls = document.querySelectorAll('#slides .slide');
+            data.hero.slides.forEach(function(sl, i){
+              var el = slideEls[i];
+              if(!el) return;
+              var img = el.querySelector('.slide-art');
+              var tag = el.querySelector('.slide-tag');
+              var sub = el.querySelector('.slide-sub');
+              var h2 = el.querySelector('h2');
+              var p = el.querySelector('p');
+              var cta = el.querySelector('.btn');
+              if(img && sl.image){ img.src = sl.image; if(sl.imageAlt) img.alt = sl.imageAlt; }
+              if(tag && sl.tag) tag.textContent = sl.tag;
+              if(sub && sl.sub) sub.textContent = sl.sub;
+              if(h2 && sl.title) h2.textContent = sl.title;
+              if(p && sl.text) p.textContent = sl.text;
+              if(cta && sl.ctaText){ cta.textContent = sl.ctaText; if(sl.ctaHref) cta.href = sl.ctaHref; }
+            });
+          }
+        }
+        // 2. Exam Countdown
+        if(data.exams && Array.isArray(data.exams.items) && data.exams.items.length){
+          var eb = document.querySelector('#sinav-takvimi .eyebrow');
+          if(eb && data.exams.eyebrow) eb.textContent = data.exams.eyebrow;
+          EXAMS = {};
+          var pillsHtml = '';
+          data.exams.items.forEach(function(it, idx){
+            EXAMS[it.id] = { target: it.target, label: it.label, calc: it.calc };
+            var on = idx === 0;
+            if(on) active = it.id;
+            pillsHtml += '<button type="button" class="ex-pill' + (on ? ' active' : '') + '" role="tab" aria-selected="' + on + '" data-ex="' + esc(it.id) + '">' + esc(it.pillLabel) + '</button>';
+          });
+          var pillsHost = document.getElementById('exCountdownPills');
+          if(pillsHost){ pillsHost.innerHTML = pillsHtml; bindExamPills(); }
+          var firstInfo = EXAMS[active];
+          if(firstInfo){
+            if(lblEl) lblEl.textContent = firstInfo.label;
+            if(calcEl) calcEl.href = firstInfo.calc;
+          }
+          update();
+        }
+        // 3. Story & Audience
+        if(data.story){
+          var sl = document.querySelector('#hikaye .intro-story .lead');
+          if(sl && data.story.lead) sl.textContent = data.story.lead;
+          var bq = document.querySelector('#hikaye blockquote');
+          if(bq && data.story.quoteText){
+            var cite = bq.querySelector('cite');
+            bq.childNodes[0].nodeValue = data.story.quoteText + '\n        ';
+            if(cite && data.story.quoteAuthor){
+              var ca = cite.querySelector('a');
+              if(ca){ ca.textContent = data.story.quoteAuthor; if(data.story.quoteUrl) ca.href = data.story.quoteUrl; }
+            }
+          }
+          if(Array.isArray(data.story.audience) && data.story.audience.length){
+            var fl = document.querySelector('#hikaye .fac-list');
+            if(fl) fl.innerHTML = data.story.audience.map(function(a){ return '<div class="fac-row"><p>' + esc(a) + '</p></div>'; }).join('');
+          }
+        }
+        // 4. Packages
+        if(data.packages && Array.isArray(data.packages.groups)){
+          var pkWrap = document.querySelector('#paketler .wrap');
+          if(pkWrap){
+            var waNum = (data.contact && data.contact.whatsapp) || '905446412172';
+            var html = '<h2 style="font-size:clamp(1.6rem,3vw,2.3rem);margin:12px 0 0;">' + esc(data.packages.title) + '</h2>' +
+              '<p class="lead" style="margin-top:10px;">' + esc(data.packages.lead) + '</p>';
+            data.packages.groups.forEach(function(grp){
+              html += '<p class="pack-group-title">' + esc(grp.groupTitle) + '</p><div class="pack-table">';
+              (grp.items || []).forEach(function(it){
+                var href = 'https://wa.me/' + encodeURIComponent(waNum) + '?text=' + encodeURIComponent(it.waText || ('Merhaba, ' + it.name + ' hakkında bilgi almak istiyorum.'));
+                html += '<div class="pack-row"><h3>' + esc(it.name) + '</h3><p>' + esc(it.description) + '</p><a class="pcta" href="' + href + '" target="_blank" rel="noopener">' + esc(it.ctaText) + '</a></div>';
+              });
+              html += '</div>';
+            });
+            pkWrap.innerHTML = html;
+          }
+        }
+        // 5. Contact
+        if(data.contact){
+          var c = data.contact;
+          var ht = document.querySelector('#iletisim .hm-hours h2');
+          if(ht && c.hoursTitle) ht.textContent = c.hoursTitle;
+          var addr = document.getElementById('addrText');
+          if(addr && Array.isArray(c.addressLines)) addr.innerHTML = c.addressLines.map(esc).join('<br>');
+          var phoneSpan = document.querySelector('#iletisim .copy-row span');
+          if(phoneSpan && c.phoneDisplay) phoneSpan.textContent = c.phoneDisplay;
+          var igA = document.querySelector('#iletisim .hm-ig a');
+          if(igA && c.instagramHandle){ igA.textContent = c.instagramHandle; if(c.instagramUrl) igA.href = c.instagramUrl; }
+        }
+        // 6. FAQs
+        if(Array.isArray(data.faqs) && data.faqs.length){
+          var faqList = document.getElementById('faqList');
+          if(faqList){
+            faqList.innerHTML = data.faqs.map(function(f, idx){
+              var n = (idx + 1) < 10 ? ('0' + (idx + 1)) : String(idx + 1);
+              return '<div class="faq-item' + (idx === 0 ? ' open' : '') + '">' +
+                '<button class="faq-q" type="button" role="tab" aria-selected="' + (idx === 0) + '" onclick="toggleFaq(this)">' +
+                  '<span class="faq-q-left"><span class="faq-num">' + n + '</span><span class="faq-q-text">' + esc(f.q) + '</span></span>' +
+                  '<span class="faq-arrow" aria-hidden="true">→</span>' +
+                '</button>' +
+                '<div class="faq-a"><p>' + esc(f.a) + '</p></div>' +
+              '</div>';
+            }).join('');
+            var firstBtn = faqList.querySelector('.faq-q');
+            if(firstBtn && typeof window.toggleFaq === 'function') window.toggleFaq(firstBtn);
+          }
+        }
+      })
+      .catch(function(){});
   })();
 
 </script>

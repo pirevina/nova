@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "updatedAt": "2026-12-22T17:26:11.291Z",
+    "updatedAt": "2026-12-22T17:33:56.917Z",
     "siteUrl": "https://novaetut.com",
     "siteName": "Nova Etüt Salonu",
     "tagline": "Gültepe · Batman"
@@ -207,7 +207,7 @@
       "title": "Çalışma Salonu · Odaklanma Atmosferi",
       "desc": "Bölmeli kişisel masalar ve denetimli sessizlik içinde verimli çalışma düzeni.",
       "layout": "third",
-      "showInGrid": false
+      "showInGrid": true
     },
     {
       "id": "gal-salon-detay",
@@ -217,7 +217,7 @@
       "title": "Bireysel Masa & Priz Detayı",
       "desc": "Her masada kişisel priz, bölmeli mahremiyet paneli ve ortopedik fileli sandalye.",
       "layout": "third",
-      "showInGrid": false
+      "showInGrid": true
     },
     {
       "id": "gal-kafeterya-2",
@@ -237,7 +237,7 @@
       "title": "Kafeterya & Dinlenme Alanı (Akşam)",
       "desc": "Mola saatlerinde dinlenebileceğiniz ayrı oturma düzeni.",
       "layout": "third",
-      "showInGrid": false
+      "showInGrid": true
     },
     {
       "id": "gal-koc",

@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "updatedAt": "2026-12-22T16:46:10.752Z",
+    "updatedAt": "2026-12-22T17:08:30.844Z",
     "siteUrl": "https://novaetut.com",
     "siteName": "Nova Etüt Salonu",
     "tagline": "Gültepe · Batman"
@@ -363,6 +363,60 @@
       "sections": [],
       "calloutTitle": "Nova Etüt’te Pratik Uygulama",
       "calloutText": "Nova Etüt Salonu’nda çalışma düzeni 50 dakika kapalı kapı odak ve 10 dakika mola bloklarıyla ilerler; telefon ve dikkat dağıtıcılar seans başında kenara alınır. Her gün 10:00–22:00 saatleri arasındaki sessiz ortamda yanlış defteri ve düzenli tekrar alışkanlığını birlikte oturtabilirsiniz.",
+      "references": []
+    },
+    {
+      "slug": "yks-de-net-artiran-calisma-sistemi-tyt-ve-ayt-icin-3-dakikalik-rehber",
+      "categoryKey": "ogrenme",
+      "categoryLabel": "Öğrenme Bilimi",
+      "readTime": "4 dk okuma",
+      "title": "YKS’de Net Artıran Çalışma Sistemi: TYT ve AYT İçin 3 Dakikalık Rehber",
+      "summary": "YKS hazırlığında TYT hızı ile AYT derinliğini dengeleyen, deneme analizi ve aralıklı tekrara dayalı 3 dakikalık çalışma rehberi.",
+      "tags": [
+        "YKS",
+        "Çalışma Stratejisi"
+      ],
+      "isStaticBuilt": true,
+      "lead": "YKS sürecini LGS’den ayıran en kritik fark, tek bir sınav mantığıyla değil birbirini tamamlayan iki ayrı katmanla ilerlemektir: hız ve yorum isteyen TYT ile derin bilgi ve çözüm gücü gerektiren AYT.",
+      "sections": [
+        {
+          "heading": "1. Temel Yaklaşım",
+          "paragraphs": [
+            "YKS hazırlığında netleri kalıcı biçimde yükselten şey, rastgele saatler biriktirmek değil; TYT ve AYT’nin doğasına uygun bir ritim kurmaktır. İlk dönem konularını bitirmeye odaklanırken eski üniteleri bırakmamak, sınava kadar elinizdeki en güçlü avantajdır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "TYT ve AYT’yi Aynı Sepete Atmayın",
+          "paragraphs": [
+            "• TYT tarafında okuma hızı, çeldirici eleme ve süre yönetimi belirleyicidir. Rutin paragraf ve problem blokları günün erken saatlerinde daha verimli akar.\n• AYT tarafında ise \"tanıdık gelmek\" yetmez; formülü, ispat mantığını ve istisnaları kalem oynatarak hatırlamanız gerekir. Konu biter bitmez seviye atlayan testlere geçin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Zamanı Kırılgan Olmayan Bloklarla Yönetin",
+          "paragraphs": [
+            "• Tek oturuşta saatlerce ekran veya kitap başında kalmak zihinsel yorgunluğu artırır. 50 dakika odak + 10 dakika mola düzenini günün ana iskeleti yapın.\n• Molalarda bildirim akışına girmek yerine ayağa kalkmak, su içmek veya kısa bir nefes aralığı vermek bir sonraki bloğun başlangıç hızını korur."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Deneme Analizini \"Puan Bakma\" Seansına Dönüştürmeyin",
+          "paragraphs": [
+            "• Deneme bittiğinde toplam nete bakıp kapatmak gelişimi yavaşlatır. Her denemeden sonra soruları şu üç grupta ayırın: bilgi eksiği, işlem/okuma hatası ve süre tuzağı.\n• Yanlış defterine her soruyu değil, tekrar karşılaştığınızda sizi durduracak kalıpları yazın. Hafta sonu bu defteri kapatıp yeniden çözmeden yeni deneme yükü bindirmeyin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Unutma Eğrisini Haftalık Tekrarlarla Kırın",
+          "paragraphs": [
+            "• Yeni başlıklar açıldıkça ilk konuların silinmesi doğaldır. Günlük plana 20–30 dakikalık sabit bir tekrar cebi ekleyin.\n• Haftanın bir gününü tamamen \"tamamlama ve onarım\" bloğuna ayırmak, denemelerdeki dalgalanmayı azaltır."
+          ],
+          "bullets": []
+        }
+      ],
+      "calloutTitle": "Nova Etüt’te Pratik Uygulama",
+      "calloutText": "Nova Etüt Salonu’nda 10:00–22:00 arası 50 dakikalık kapalı kapı odak seansları ve düzenli mola akışıyla TYT-AYT temposunu bölmeye bilirsiniz. Telefonu seans dışında tutmak ve deneme sonrası yanlışları aynı gün masada ayıklamak en hızlı net kazancını sağlar.",
       "references": []
     }
   ]

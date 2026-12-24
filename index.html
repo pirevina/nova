@@ -11,12 +11,12 @@
 
   <meta property="og:locale" content="tr_TR" />
   <meta property="og:title" content="Nova Etüt Salonu — Batman Gültepe" />
-  <meta property="og:description" content="Her usta bir zamanlar çıraktı. Sabırla işlenen bir emeğin atölyesi." />
+  <meta property="og:description" content="Batman’da yeni nesil bireysel çalışma alanı. Sessiz ortam, kişiye özel masa ve profesyonel eğitim koçluğu." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://nova.tr/" />
-  <meta property="og:image" content="https://nova.tr/assets/nova-salon.jpg" />
+  <meta property="og:image" content="https://nova.tr/assets/nova-salon-hero.jpg" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:image" content="https://nova.tr/assets/nova-salon.jpg" />
+  <meta name="twitter:image" content="https://nova.tr/assets/nova-salon-hero.jpg" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -28,7 +28,7 @@
     "@type": "EducationalOrganization",
     "name": "Nova Etüt Salonu",
     "url": "https://nova.tr/",
-    "image": "https://nova.tr/assets/nova-salon.jpg",
+    "image": "https://nova.tr/assets/nova-salon-hero.jpg",
     "description": "Batman Gültepe Efa Life'ta aylık standart ve sabit masa üyelikli bireysel çalışma salonu, opsiyonel birebir koçluk ve deneme kulübü.",
     "areaServed": "Batman",
     "address": {
@@ -40,7 +40,7 @@
       "addressCountry": "TR"
     },
     "telephone": "+905446412172",
-    "hasMap": "https://maps.app.goo.gl/WmnmSVj6D8cphxf48",
+    "hasMap": "https://www.google.com/maps/place/Nova+Et%C3%BCt+Salonu/@37.923709,41.1408624,17z/data=!3m1!4b1!4m6!3m5!1s0x400b47c8423adc7f:0x4d226417183c36df!8m2!3d37.923709!4d41.1408624!16s%2Fg%2F11z_y91cr1",
     "geo": {
       "@type": "GeoCoordinates",
       "latitude": 37.923709,
@@ -111,23 +111,23 @@
 
   <style>
     :root{
-      /* layout: atölye/çıraklık hikayesi — ham madde / işçilik / eser üç perdeli bir yolculuk */
-      --bg:#EFE3C2; --bg-raised:#F5EAD0; --fg:#271C14; --muted:#6E5D46;
-      --line:#DBC99A; --teal:#1F6F78; --teal-ink:#F4EFDA; --terracotta:#C1452D; --mustard:#E0A433;
+      /* layout: Nova v2 — Lacivert & Altın kurumsal palet */
+      --bg:#F4F6FA; --bg-raised:#FFFFFF; --fg:#0B1B36; --muted:#4A5D7A;
+      --line:#D4DFEE; --teal:#1B447E; --teal-ink:#FFFFFF; --terracotta:#B8820E; --mustard:#E8B839; --gold:#E8B839;
       --font-display:'Bricolage Grotesque',system-ui,sans-serif;
       --font-body:'Karla',system-ui,-apple-system,sans-serif;
       color-scheme: light;
     }
     @media (prefers-color-scheme: dark){
       :root:not([data-theme="light"]){
-        --bg:#1E1812; --bg-raised:#2A2219; --fg:#F1E6D2; --muted:#BBA982;
-        --line:#443823; --teal:#4FA6AE; --teal-ink:#102023; --terracotta:#E07058; --mustard:#F0BE5E;
+        --bg:#081428; --bg-raised:#102240; --fg:#F2F6FC; --muted:#A5B6D2;
+        --line:#1F365C; --teal:#5692E0; --teal-ink:#071224; --terracotta:#F0C24B; --mustard:#F0C24B; --gold:#F0C24B;
         color-scheme: dark;
       }
     }
     :root[data-theme="dark"]{
-      --bg:#1E1812; --bg-raised:#2A2219; --fg:#F1E6D2; --muted:#BBA982;
-      --line:#443823; --teal:#4FA6AE; --teal-ink:#102023; --terracotta:#E07058; --mustard:#F0BE5E;
+      --bg:#081428; --bg-raised:#102240; --fg:#F2F6FC; --muted:#A5B6D2;
+      --line:#1F365C; --teal:#5692E0; --teal-ink:#071224; --terracotta:#F0C24B; --mustard:#F0C24B; --gold:#F0C24B;
       color-scheme: dark;
     }
     *, *::before, *::after{box-sizing:border-box;}
@@ -144,7 +144,7 @@
     .eyebrow::before{content:"";width:18px;height:2px;background:var(--mustard);display:inline-block;}
     .lead{color:var(--muted);font-size:1.08rem;max-width:62ch;}
     .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;border-radius:3px;font-weight:700;font-size:.95rem;border:2px solid transparent;cursor:pointer;text-decoration:none;transition:opacity .15s ease;}
-    .btn-solid{background:var(--terracotta);color:#FFF6E8;}
+    .btn-solid{background:var(--gold);color:#0B1B36;}
     .btn-solid:hover{opacity:.9;}
     .btn-teal{background:var(--teal);color:var(--teal-ink);}
     .btn-teal:hover{opacity:.9;}
@@ -179,17 +179,17 @@
     .slides a, .slides button{cursor:pointer;}
     .slide{position:absolute;inset:0;opacity:0;transition:opacity .8s ease;display:flex;align-items:center;height:100%;pointer-events:none;}
     .slide.active{opacity:1;pointer-events:auto;}
-    .slide-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:right center;display:block;pointer-events:none;}
+    .slide-art{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center center;display:block;pointer-events:none;}
     .slide-scrim{position:absolute;inset:0;pointer-events:none;}
-    .slide-scrim.s1{background:linear-gradient(90deg, rgba(232,185,85,.92) 0%, rgba(232,185,85,.72) 40%, rgba(232,185,85,0) 70%);}
-    .slide-scrim.s2{background:linear-gradient(90deg, rgba(20,69,75,.92) 0%, rgba(20,69,75,.72) 40%, rgba(20,69,75,0) 70%);}
-    .slide-scrim.s3{background:linear-gradient(90deg, rgba(140,42,24,.92) 0%, rgba(140,42,24,.72) 40%, rgba(140,42,24,0) 70%);}
+    .slide-scrim.s1{background:linear-gradient(90deg, rgba(11,27,54,.93) 0%, rgba(11,27,54,.74) 42%, rgba(11,27,54,.08) 74%);}
+    .slide-scrim.s2{background:linear-gradient(90deg, rgba(16,42,84,.93) 0%, rgba(16,42,84,.74) 42%, rgba(16,42,84,.08) 74%);}
+    .slide-scrim.s3{background:linear-gradient(90deg, rgba(10,22,44,.94) 0%, rgba(10,22,44,.75) 42%, rgba(10,22,44,.08) 74%);}
     @media (max-width:760px){
       .slide{align-items:flex-end;}
-      .slide-art{object-position:72% center;}
-      .slide-scrim.s1{background:linear-gradient(0deg, rgba(232,185,85,.96) 0%, rgba(232,185,85,.78) 46%, rgba(232,185,85,.12) 100%);}
-      .slide-scrim.s2{background:linear-gradient(0deg, rgba(20,69,75,.96) 0%, rgba(20,69,75,.78) 46%, rgba(20,69,75,.12) 100%);}
-      .slide-scrim.s3{background:linear-gradient(0deg, rgba(140,42,24,.96) 0%, rgba(140,42,24,.78) 46%, rgba(140,42,24,.12) 100%);}
+      .slide-art{object-position:center 72%;}
+      .slide-scrim.s1{background:linear-gradient(0deg, rgba(11,27,54,.95) 0%, rgba(11,27,54,.68) 44%, rgba(11,27,54,.04) 82%, rgba(11,27,54,0) 100%);}
+      .slide-scrim.s2{background:linear-gradient(0deg, rgba(16,42,84,.95) 0%, rgba(16,42,84,.68) 44%, rgba(16,42,84,.06) 85%, rgba(16,42,84,0) 100%);}
+      .slide-scrim.s3{background:linear-gradient(0deg, rgba(10,22,44,.95) 0%, rgba(10,22,44,.68) 44%, rgba(10,22,44,.06) 85%, rgba(10,22,44,0) 100%);}
     }
 
     /* 2027 Sınav Takvimi Geri Sayım Şeridi */
@@ -199,7 +199,7 @@
     .ex-pills{display:flex;flex-wrap:wrap;gap:6px;}
     .ex-pill{border:1px solid var(--line);background:var(--bg);color:var(--muted);padding:6px 13px;border-radius:999px;font-family:var(--font-display);font-size:.78rem;font-weight:700;letter-spacing:.04em;cursor:pointer;transition:all .15s ease;}
     .ex-pill:hover{border-color:var(--fg);color:var(--fg);}
-    .ex-pill.active{background:var(--fg);border-color:var(--fg);color:#FFFDF6;}
+    .ex-pill.active{background:var(--fg);border-color:var(--fg);color:#FFFFFF;}
     .ex-meta{font-size:.86rem;color:var(--muted);display:flex;align-items:center;gap:10px;flex-wrap:wrap;}
     .ex-meta strong{color:var(--fg);font-weight:700;}
     .ex-calc-link{color:var(--teal);font-weight:700;text-decoration:none;font-size:.82rem;}
@@ -321,7 +321,7 @@
     .rev-count{font-size:.78rem;color:var(--muted);font-weight:600;}
     .rev-nav-controls{display:inline-flex;align-items:center;gap:6px;}
     .rev-nav-btn{width:36px;height:36px;border-radius:999px;border:1px solid var(--line);background:var(--bg-raised);color:var(--fg);font-size:1.15rem;line-height:1;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:all .15s ease;}
-    .rev-nav-btn:hover{border-color:var(--fg);background:var(--fg);color:#FFFDF6;}
+    .rev-nav-btn:hover{border-color:var(--fg);background:var(--fg);color:#FFFFFF;}
 
     .rev-grid{display:grid;grid-template-columns:repeat(3, minmax(0,1fr));gap:16px;}
     @media (max-width:940px){.rev-grid{grid-template-columns:repeat(2, minmax(0,1fr));}}
@@ -359,7 +359,7 @@
     .ig-media{position:relative;aspect-ratio:4/3;background:var(--fg);overflow:hidden;}
     .ig-media img{width:100%;height:100%;object-fit:cover;transition:transform .4s ease;}
     .ig-card:hover .ig-media img{transform:scale(1.04);}
-    .ig-badge{position:absolute;top:10px;right:10px;padding:3px 9px;border-radius:999px;background:rgba(39,28,20,.78);color:#FFFDF6;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(4px);}
+    .ig-badge{position:absolute;top:10px;right:10px;padding:3px 9px;border-radius:999px;background:rgba(11,27,54,.78);color:#FFFFFF;font-size:.68rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;backdrop-filter:blur(4px);}
     .ig-body{padding:15px 16px 16px;display:flex;flex-direction:column;justify-content:space-between;gap:10px;flex:1;}
     .ig-cap{margin:0;font-size:.88rem;line-height:1.58;color:var(--fg);display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden;}
     .ig-foot{display:flex;align-items:center;justify-content:space-between;font-size:.75rem;color:var(--muted);padding-top:10px;border-top:1px solid color-mix(in srgb, var(--line) 70%, transparent);}
@@ -396,25 +396,25 @@
       .faq-stage{order:-1;padding:22px 20px;}
     }
 
-    footer{background:var(--fg);color:#F4EFDA;}
+    footer{background:var(--fg);color:#F2F6FC;}
     footer .wrap{padding-block:52px;}
     .foot-grid{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:36px;}
     @media (max-width:760px){.foot-grid{grid-template-columns:1fr;}}
     footer h4{margin:0 0 14px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;opacity:.7;color:var(--mustard);}
     footer p, footer li{font-size:.92rem;opacity:.9;}
     footer ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;}
-    .fine{border-top:1px solid rgba(244,239,218,.2);margin-top:32px;padding-top:16px;font-size:.78rem;opacity:.6;}
+    .fine{border-top:1px solid rgba(242,246,252,.2);margin-top:32px;padding-top:16px;font-size:.78rem;opacity:.6;}
     .foot-sign{margin-top:24px;display:flex;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:wrap;font-size:.78rem;}
-    .kirkyama-sign{display:inline-flex;align-items:center;gap:8px;opacity:.92;color:#F4EFDA;font-size:.82rem;letter-spacing:.02em;text-decoration:none;transition:opacity .15s ease;}
+    .kirkyama-sign{display:inline-flex;align-items:center;gap:8px;opacity:.92;color:#F2F6FC;font-size:.82rem;letter-spacing:.02em;text-decoration:none;transition:opacity .15s ease;}
     .kirkyama-sign:hover{opacity:1;}
     .kirkyama-sign img{height:22px;width:auto;display:block;}
 
     /* ================= ODAK & DENEME SAYACI + YÜZEN RADYO İKONU ================= */
     .fab-stack{position:fixed;right:max(18px, env(safe-area-inset-right,0px));bottom:max(18px, env(safe-area-inset-bottom,0px));z-index:45;display:flex;flex-direction:column;align-items:flex-end;gap:10px;}
-    .radio-fab{width:48px;height:48px;border-radius:999px;background:var(--fg);color:#FFFDF6;border:1px solid rgba(224,164,51,.45);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 26px rgba(39,28,20,.24);transition:transform .18s ease,background .18s ease,border-color .18s ease;position:relative;}
+    .radio-fab{width:48px;height:48px;border-radius:999px;background:var(--fg);color:#FFFFFF;border:1px solid rgba(232,184,57,.45);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 26px rgba(11,27,54,.24);transition:transform .18s ease,background .18s ease,border-color .18s ease;position:relative;}
     .radio-fab:hover{transform:translateY(-2px);background:var(--teal);border-color:var(--teal);}
     .radio-fab.open{background:var(--terracotta);border-color:var(--terracotta);}
-    .radio-fab.playing{border-color:var(--mustard);box-shadow:0 0 0 3px rgba(224,164,51,.22), 0 10px 26px rgba(39,28,20,.28);}
+    .radio-fab.playing{border-color:var(--mustard);box-shadow:0 0 0 3px rgba(232,184,57,.22), 0 10px 26px rgba(11,27,54,.28);}
     .radio-fab .eq-bars{display:none;align-items:flex-end;gap:2.5px;height:15px;}
     .radio-fab .eq-bars i{display:block;width:2.5px;background:var(--mustard);border-radius:2px;animation:eqBounce .9s ease-in-out infinite;}
     .radio-fab .eq-bars i:nth-child(1){height:7px;animation-delay:0s;}
@@ -424,14 +424,14 @@
     .radio-fab.playing .eq-bars{display:inline-flex;}
     @keyframes eqBounce{0%,100%{transform:scaleY(.45);}50%{transform:scaleY(1);}}
 
-    .timer-fab{width:48px;height:48px;padding:0;border-radius:999px;background:var(--fg);color:#FFFDF6;border:1px solid rgba(224,164,51,.45);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 26px rgba(39,28,20,.24);transition:transform .18s ease,background .18s ease,border-color .18s ease;}
+    .timer-fab{width:48px;height:48px;padding:0;border-radius:999px;background:var(--fg);color:#FFFFFF;border:1px solid rgba(232,184,57,.45);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;box-shadow:0 10px 26px rgba(11,27,54,.24);transition:transform .18s ease,background .18s ease,border-color .18s ease;}
     .timer-fab:hover{transform:translateY(-2px);background:var(--terracotta);border-color:var(--terracotta);}
     .timer-fab svg{flex-shrink:0;opacity:.94;}
 
     /* Setup Overlay — Single-Screen Fit on All Devices (Atelier Palette) */
-    .tm-overlay{position:fixed;inset:0;z-index:115;background:rgba(39,28,20,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:16px;}
+    .tm-overlay{position:fixed;inset:0;z-index:115;background:rgba(11,27,54,.72);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:16px;}
     .tm-overlay.open{display:flex;}
-    .tm-card{width:min(430px,100%);max-width:100%;height:min(700px,94svh);background:var(--bg-raised);color:var(--fg);border:1px solid var(--line);border-radius:20px;padding:22px 24px 24px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 80px rgba(39,28,20,.38);overflow:hidden;}
+    .tm-card{width:min(430px,100%);max-width:100%;height:min(700px,94svh);background:var(--bg-raised);color:var(--fg);border:1px solid var(--line);border-radius:20px;padding:22px 24px 24px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 30px 80px rgba(11,27,54,.38);overflow:hidden;}
     .tm-card > *, .tm-stage > *{min-width:0;max-width:100%;}
     @media (max-width:540px){
       .tm-overlay{padding:0;}
@@ -484,63 +484,63 @@
     .tm-alarm-btn{display:inline-flex;align-items:center;gap:7px;background:transparent;border:none;color:var(--muted);font-size:.82rem;font-weight:600;padding:4px 10px;cursor:pointer;transition:color .15s ease;}
     .tm-alarm-btn.on{color:var(--teal);}
 
-    .tm-outline-btn{width:100%;padding:14px 24px;border-radius:999px;border:1.5px solid var(--terracotta);background:var(--terracotta);color:#FFF6E8;font-family:var(--font-display);font-size:.86rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:opacity .18s ease,transform .15s ease;flex-shrink:0;}
+    .tm-outline-btn{width:100%;padding:14px 24px;border-radius:999px;border:1.5px solid var(--gold);background:var(--gold);color:#0B1B36;font-family:var(--font-display);font-size:.86rem;font-weight:700;letter-spacing:.16em;text-transform:uppercase;cursor:pointer;transition:opacity .18s ease,transform .15s ease;flex-shrink:0;}
     .tm-outline-btn:hover{opacity:.92;}
     .tm-outline-btn:active{transform:scale(.99);}
 
     /* Fullscreen Focus Stage (Atelier Espresso Theme) */
-    .tm-stage{position:fixed;inset:0;width:100vw;max-width:100vw;z-index:130;background:var(--fg);color:#F4EFDA;display:none;flex-direction:column;justify-content:space-between;padding:max(18px, env(safe-area-inset-top,0px)) clamp(18px,4vw,36px) max(26px, env(safe-area-inset-bottom,0px));user-select:none;-webkit-user-select:none;overflow:hidden;}
+    .tm-stage{position:fixed;inset:0;width:100vw;max-width:100vw;z-index:130;background:var(--fg);color:#F2F6FC;display:none;flex-direction:column;justify-content:space-between;padding:max(18px, env(safe-area-inset-top,0px)) clamp(18px,4vw,36px) max(26px, env(safe-area-inset-bottom,0px));user-select:none;-webkit-user-select:none;overflow:hidden;}
     .tm-stage .tm-topbar{grid-template-columns:1fr auto 1fr;}
     .tm-stage .tm-topbar > :first-child{justify-self:start;}
     .tm-stage .tm-topbar > :last-child{justify-self:end;}
-    .tm-close-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1px solid rgba(244,239,218,.35);background:rgba(244,239,218,.1);color:#FFFDF6;font-family:var(--font-body);font-size:.82rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .15s ease,border-color .15s ease;}
+    .tm-close-pill{display:inline-flex;align-items:center;gap:6px;padding:7px 14px;border-radius:999px;border:1px solid rgba(242,246,252,.35);background:rgba(242,246,252,.1);color:#FFFFFF;font-family:var(--font-body);font-size:.82rem;font-weight:700;cursor:pointer;white-space:nowrap;transition:background .15s ease,border-color .15s ease;}
     .tm-close-pill:hover{background:var(--terracotta);border-color:var(--terracotta);}
-    .tm-stage .tm-icon-btn{color:rgba(244,239,218,.84);}
-    .tm-stage .tm-icon-btn:hover{background:rgba(244,239,218,.12);color:#FFFDF6;}
-    .tm-stage .tm-outline-btn{background:transparent;border-color:var(--mustard);color:#FFFDF6;}
+    .tm-stage .tm-icon-btn{color:rgba(242,246,252,.84);}
+    .tm-stage .tm-icon-btn:hover{background:rgba(242,246,252,.12);color:#FFFFFF;}
+    .tm-stage .tm-outline-btn{background:transparent;border-color:var(--mustard);color:#FFFFFF;}
     .tm-stage .tm-outline-btn:hover{background:var(--mustard);color:var(--fg);}
     .tm-stage.open{display:flex;}
     .tm-stage-center{display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;flex:1;min-height:0;padding:10px 0;}
 
     /* Concentric Minimalist Clock Dial */
     .tm-dial-rings{position:relative;width:clamp(140px,24vw,190px);height:clamp(140px,24vw,190px);display:flex;align-items:center;justify-content:center;margin-bottom:clamp(18px,3.5vh,30px);}
-    .tm-ring{position:absolute;border-radius:50%;border:1px solid rgba(224,164,51,.18);pointer-events:none;}
-    .tm-ring.r1{inset:0;background:radial-gradient(circle,rgba(224,164,51,.07) 0%,transparent 72%);}
+    .tm-ring{position:absolute;border-radius:50%;border:1px solid rgba(232,184,57,.18);pointer-events:none;}
+    .tm-ring.r1{inset:0;background:radial-gradient(circle,rgba(232,184,57,.07) 0%,transparent 72%);}
     .tm-ring.r2{inset:14%;}
-    .tm-ring.r3{inset:27%;background:rgba(224,164,51,.05);}
+    .tm-ring.r3{inset:27%;background:rgba(232,184,57,.05);}
     .tm-stage.running .tm-ring.r1{animation:dialBreath 4s ease-in-out infinite;}
     @keyframes dialBreath{0%,100%{transform:scale(1);opacity:.7;}50%{transform:scale(1.04);opacity:1;}}
 
     .tm-clock-svg{position:relative;z-index:2;width:50%;height:50%;color:var(--mustard);}
-    .tm-digits{font-family:var(--font-display);font-size:clamp(2.7rem,10vw,4.8rem);font-weight:700;line-height:1.05;letter-spacing:-0.02em;font-variant-numeric:tabular-nums;color:#FFFDF6;margin:0 0 10px;}
-    .tm-stage-sub{font-size:clamp(.86rem,1.8vw,.98rem);color:rgba(244,239,218,.74);max-width:34ch;line-height:1.5;margin:0;}
+    .tm-digits{font-family:var(--font-display);font-size:clamp(2.7rem,10vw,4.8rem);font-weight:700;line-height:1.05;letter-spacing:-0.02em;font-variant-numeric:tabular-nums;color:#FFFFFF;margin:0 0 10px;}
+    .tm-stage-sub{font-size:clamp(.86rem,1.8vw,.98rem);color:rgba(242,246,252,.74);max-width:34ch;line-height:1.5;margin:0;}
     .tm-stage-goal{font-size:.82rem;color:var(--mustard);margin-top:6px;min-height:1.2em;}
-    .tm-laps{margin-top:12px;max-height:76px;overflow-y:auto;width:min(300px,82vw);font-size:.78rem;color:rgba(244,239,218,.75);scrollbar-width:none;}
+    .tm-laps{margin-top:12px;max-height:76px;overflow-y:auto;width:min(300px,82vw);font-size:.78rem;color:rgba(242,246,252,.75);scrollbar-width:none;}
     .tm-laps::-webkit-scrollbar{display:none;}
-    .tm-lap-row{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid rgba(244,239,218,.14);}
+    .tm-lap-row{display:flex;justify-content:space-between;padding:4px 0;border-bottom:1px solid rgba(242,246,252,.14);}
 
     .tm-stage-foot{width:min(340px,100%);margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:14px;flex-shrink:0;}
     .tm-sub-actions{display:flex;align-items:center;justify-content:center;gap:22px;}
-    .tm-text-btn{background:transparent;border:none;color:rgba(244,239,218,.62);font-family:var(--font-body);font-size:.85rem;font-weight:500;cursor:pointer;padding:4px 8px;transition:color .15s ease;}
-    .tm-text-btn:hover{color:#FFFDF6;}
+    .tm-text-btn{background:transparent;border:none;color:rgba(242,246,252,.62);font-family:var(--font-body);font-size:.85rem;font-weight:500;cursor:pointer;padding:4px 8px;transition:color .15s ease;}
+    .tm-text-btn:hover{color:#FFFFFF;}
 
     /* Fullscreen Stage Music Pill */
-    .tm-stage-music{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;border:1px solid rgba(224,164,51,.3);background:rgba(244,239,218,.06);max-width:min(340px,92vw);}
-    .tm-sm-btn{background:transparent;border:none;color:#FFFDF6;width:28px;height:28px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;transition:background .15s ease;}
-    .tm-sm-btn:hover{background:rgba(244,239,218,.14);}
-    .tm-sm-title{font-size:.78rem;color:rgba(244,239,218,.84);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0;}
+    .tm-stage-music{display:inline-flex;align-items:center;gap:10px;padding:7px 14px;border-radius:999px;border:1px solid rgba(232,184,57,.3);background:rgba(242,246,252,.06);max-width:min(340px,92vw);}
+    .tm-sm-btn{background:transparent;border:none;color:#FFFFFF;width:28px;height:28px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;transition:background .15s ease;}
+    .tm-sm-btn:hover{background:rgba(242,246,252,.14);}
+    .tm-sm-title{font-size:.78rem;color:rgba(242,246,252,.84);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0;}
 
     /* ================= NOVA ODAK SESLERİ (YANDAN AÇILAN TAM BOY SIDE DRAWER) ================= */
-    .radio-backdrop{position:fixed;inset:0;z-index:94;background:rgba(20,14,10,.46);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .26s ease;touch-action:none;}
+    .radio-backdrop{position:fixed;inset:0;z-index:94;background:rgba(8,20,40,.52);backdrop-filter:blur(4px);-webkit-backdrop-filter:blur(4px);opacity:0;pointer-events:none;transition:opacity .26s ease;touch-action:none;}
     .radio-backdrop.open{opacity:1;pointer-events:auto;}
-    .radio-drawer{position:fixed;top:0;right:0;bottom:0;height:100vh;height:100svh;z-index:95;width:min(410px, 86vw);max-width:100vw;background:var(--bg-raised);border-left:1px solid var(--fg);border-radius:16px 0 0 16px;box-shadow:-18px 0 56px rgba(39,28,20,.34);display:flex;flex-direction:column;overflow:hidden;transform:translateX(104%);pointer-events:none;transition:transform .3s cubic-bezier(.22,.61,.36,1);touch-action:pan-y;}
+    .radio-drawer{position:fixed;top:0;right:0;bottom:0;height:100vh;height:100svh;z-index:95;width:min(410px, 86vw);max-width:100vw;background:var(--bg-raised);border-left:1px solid var(--fg);border-radius:16px 0 0 16px;box-shadow:-18px 0 56px rgba(11,27,54,.34);display:flex;flex-direction:column;overflow:hidden;transform:translateX(104%);pointer-events:none;transition:transform .3s cubic-bezier(.22,.61,.36,1);touch-action:pan-y;}
     .radio-drawer.open{transform:translateX(0);pointer-events:auto;}
     .radio-drawer.dragging{transition:none!important;}
-    .radio-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:max(16px, env(safe-area-inset-top,0px)) 18px 14px;background:var(--fg);color:#FFFDF6;flex-shrink:0;}
+    .radio-drawer-head{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:max(16px, env(safe-area-inset-top,0px)) 18px 14px;background:var(--fg);color:#FFFFFF;flex-shrink:0;}
     .radio-drawer-head-info{display:flex;flex-direction:column;gap:2px;min-width:0;}
     .radio-drawer-head-info strong{font-family:var(--font-display);font-size:1rem;letter-spacing:.02em;}
     .radio-drawer-head-info span{font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mustard);font-weight:700;}
-    .radio-close{width:34px;height:34px;border-radius:999px;border:1px solid rgba(255,253,246,.24);background:transparent;color:#FFFDF6;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-size:1.2rem;line-height:1;flex-shrink:0;transition:background .15s ease;}
+    .radio-close{width:34px;height:34px;border-radius:999px;border:1px solid rgba(255,253,246,.24);background:transparent;color:#FFFFFF;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;font-size:1.2rem;line-height:1;flex-shrink:0;transition:background .15s ease;}
     .radio-close:hover{background:rgba(255,255,255,.16);}
 
     .radio-deck{background:var(--bg);padding:18px 18px 16px;display:flex;flex-direction:column;gap:14px;border-bottom:1px solid var(--line);flex-shrink:0;}
@@ -562,7 +562,7 @@
     .radio-btns{display:flex;align-items:center;gap:7px;}
     .r-btn{width:36px;height:36px;border-radius:999px;border:1px solid var(--line);background:var(--bg-raised);color:var(--fg);display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:all .15s ease;}
     .r-btn:hover{border-color:var(--fg);}
-    .r-btn.play{width:44px;height:44px;background:var(--terracotta);border-color:var(--terracotta);color:#FFF6E8;}
+    .r-btn.play{width:44px;height:44px;background:var(--terracotta);border-color:var(--terracotta);color:#FFFFFF;}
     .r-btn.play:hover{opacity:.9;}
     .r-btn.active{background:var(--teal);border-color:var(--teal);color:var(--teal-ink);}
     .radio-vol{display:inline-flex;align-items:center;gap:6px;color:var(--muted);font-size:.76rem;}
@@ -574,7 +574,7 @@
     .r-track{width:100%;background:transparent;border:none;border-bottom:1px solid var(--line);padding:11px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;text-align:left;color:var(--fg);font-size:.88rem;cursor:pointer;transition:background .12s ease;}
     .r-track:last-child{border-bottom:none;}
     .r-track:hover{background:var(--bg);}
-    .r-track.active{background:var(--fg);color:#FFFDF6;}
+    .r-track.active{background:var(--fg);color:#FFFFFF;}
     .r-track .rt-left{display:flex;align-items:center;gap:10px;min-width:0;flex:1;}
     .r-track .rt-num{font-size:.72rem;opacity:.6;font-variant-numeric:tabular-nums;width:20px;flex-shrink:0;}
     .r-track .rt-name{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-weight:600;}
@@ -582,11 +582,152 @@
     .radio-credit{font-size:.74rem;color:var(--muted);border-top:1px solid var(--line);padding:10px 18px max(12px, env(safe-area-inset-bottom,0px));background:var(--bg);flex-shrink:0;display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;}
 
     /* Bottom-Left Floating Mini Player (Never collides with right-bottom FAB stack) */
-    .mini-player{position:fixed;left:max(16px, env(safe-area-inset-left,0px));bottom:max(18px, env(safe-area-inset-bottom,0px));z-index:44;display:none;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:var(--fg);color:#FFFDF6;border:1px solid rgba(224,164,51,.38);box-shadow:0 10px 28px rgba(39,28,20,.26);max-width:min(320px, calc(100vw - 96px));}
+    .mini-player{position:fixed;left:max(16px, env(safe-area-inset-left,0px));bottom:max(18px, env(safe-area-inset-bottom,0px));z-index:44;display:none;align-items:center;gap:8px;padding:7px 12px;border-radius:999px;background:var(--fg);color:#FFFFFF;border:1px solid rgba(232,184,57,.38);box-shadow:0 10px 28px rgba(11,27,54,.26);max-width:min(320px, calc(100vw - 96px));}
     .mini-player.show{display:inline-flex;}
-    .mp-btn{background:transparent;border:none;color:#FFFDF6;width:28px;height:28px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;}
+    .mp-btn{background:transparent;border:none;color:#FFFFFF;width:28px;height:28px;border-radius:999px;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0;}
     .mp-btn:hover{background:rgba(255,255,255,.14);}
     .mp-title{background:transparent;border:none;color:inherit;padding:0;text-align:left;font-family:inherit;font-size:.78rem;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;flex:1;min-width:0;cursor:pointer;}
+
+    /* ================= İMKANLAR BÖLÜMÜ (TAŞINAN OLANAKLAR SAYFASI) ================= */
+    .btn-sm{padding:8px 14px;font-size:.82rem;}
+    .fac-hero{padding:56px 0 56px;border-bottom:1px solid var(--line);}
+    .fac-hero h2{font-size:clamp(1.75rem,3.6vw,2.65rem);line-height:1.12;margin:12px 0 14px;max-width:24ch;}
+    .hero-stats{display:grid;grid-template-columns:repeat(4, minmax(0,1fr));margin-top:34px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+    @media (max-width:820px){.hero-stats{grid-template-columns:repeat(2, minmax(0,1fr));}}
+    @media (max-width:480px){.hero-stats{grid-template-columns:1fr;}}
+    .stat-box{padding:20px 22px;border-left:1px solid var(--line);}
+    .stat-box:first-child{border-left:none;padding-left:0;}
+    @media (max-width:820px){
+      .stat-box{border-left:none;padding:16px 0;border-bottom:1px solid var(--line);}
+      .stat-box:nth-child(even){padding-left:20px;border-left:1px solid var(--line);}
+      .stat-box:nth-last-child(-n+2){border-bottom:none;}
+    }
+    @media (max-width:480px){
+      .stat-box,.stat-box:nth-child(even){padding:14px 0;border-left:none;border-bottom:1px solid var(--line);}
+      .stat-box:last-child{border-bottom:none;}
+    }
+    .stat-box span{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);font-weight:700;margin-bottom:6px;}
+    .stat-box strong{font-family:var(--font-display);font-size:1.25rem;display:block;line-height:1.2;}
+    .stat-box small{display:block;font-size:.82rem;color:var(--muted);margin-top:4px;}
+
+    .space-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 20px;}
+    .s-tab{background:var(--bg-raised);border:1px solid var(--line);color:var(--fg);padding:9px 16px;border-radius:999px;font-size:.84rem;font-weight:700;cursor:pointer;font-family:var(--font-body);transition:all .15s ease;}
+    .s-tab:hover{border-color:var(--fg);}
+    .s-tab.active{background:var(--fg);border-color:var(--fg);color:#FFFFFF;}
+
+    .space-stage{display:grid;grid-template-columns:1.15fr .85fr;background:var(--bg-raised);border:1px solid var(--line);border-radius:8px;overflow:hidden;}
+    @media (max-width:860px){.space-stage{grid-template-columns:1fr;}}
+    .space-img-wrap{background:var(--fg);position:relative;min-height:280px;}
+    .space-img-wrap img{width:100%;height:100%;object-fit:cover;aspect-ratio:16/10;}
+    .space-info{padding:28px 26px;display:flex;flex-direction:column;justify-content:space-between;gap:18px;}
+    .space-info h3{margin:8px 0 10px;font-size:1.45rem;line-height:1.22;}
+    .space-info p{margin:0 0 14px;color:var(--muted);}
+    .spec-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px;}
+    .spec-list li{padding:9px 12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);font-size:.88rem;font-weight:600;display:flex;align-items:center;gap:8px;}
+    .spec-list li::before{content:"—";color:var(--terracotta);font-weight:800;}
+
+    .spec-layout{display:grid;grid-template-columns:minmax(260px,.82fr) minmax(0,1.4fr);gap:48px;align-items:start;}
+    @media (max-width:900px){.spec-layout{grid-template-columns:1fr;gap:28px;}}
+    .spec-intro{position:sticky;top:92px;}
+    @media (max-width:900px){.spec-intro{position:static;}}
+    .spec-note{margin-top:20px;padding:14px 16px;border-left:2px solid var(--teal);background:color-mix(in srgb, var(--teal) 6%, transparent);font-size:.88rem;color:var(--muted);line-height:1.6;}
+    .feat-grid{display:flex;flex-direction:column;border-top:1px solid var(--line);}
+    .feat-card{display:grid;grid-template-columns:132px minmax(0,1fr);gap:14px 24px;padding:22px 14px;border-bottom:1px solid var(--line);align-items:baseline;transition:background .18s ease, padding-left .18s ease;}
+    .feat-card:hover{background:color-mix(in srgb, var(--bg-raised) 70%, transparent);padding-left:20px;}
+    @media (max-width:600px){.feat-card{grid-template-columns:1fr;gap:6px;padding:18px 8px;}.feat-card:hover{padding-left:12px;}}
+    .feat-num{font-family:var(--font-display);font-size:.8rem;letter-spacing:.1em;text-transform:uppercase;color:var(--terracotta);font-weight:700;white-space:nowrap;}
+    .feat-body h3{margin:0 0 6px;font-size:1.14rem;line-height:1.26;color:var(--fg);}
+    .feat-body p{margin:0;font-size:.91rem;color:var(--muted);line-height:1.62;}
+    @media (max-width:760px){
+      .feat-card{grid-template-columns:1fr;gap:4px;padding:14px 6px;cursor:pointer;position:relative;}
+      .feat-card:hover{padding-left:6px;}
+      .feat-num{font-size:.7rem;}
+      .feat-body h3{margin:0;font-size:1.03rem;padding-right:26px;position:relative;}
+      .feat-body h3::after{content:"+";position:absolute;right:0;top:50%;transform:translateY(-50%);font-family:var(--font-body);font-weight:700;font-size:1.15rem;color:var(--terracotta);}
+      .feat-card.is-open .feat-body h3::after{content:"−";}
+      .feat-body p{display:none;margin-top:8px;font-size:.89rem;line-height:1.58;}
+      .feat-card.is-open .feat-body p{display:block;}
+    }
+
+    .cmp-wrap{margin-top:28px;border:1px solid var(--line);border-radius:6px;overflow-x:auto;background:var(--bg-raised);}
+    .cmp-table{width:100%;border-collapse:collapse;font-size:.92rem;min-width:600px;}
+    .cmp-table th{background:var(--fg);color:#FFFFFF;text-align:left;padding:13px 16px;font-family:var(--font-display);font-size:.82rem;letter-spacing:.04em;}
+    .cmp-table td{padding:13px 16px;border-top:1px solid var(--line);vertical-align:top;}
+    .cmp-table tr:nth-child(even) td{background:color-mix(in srgb, var(--bg) 42%, transparent);}
+    .cmp-table td.win{font-weight:700;color:var(--teal);}
+    @media (max-width:720px){
+      .cmp-wrap{overflow-x:visible;border:none;background:transparent;}
+      .cmp-table{min-width:0;display:block;}
+      .cmp-table thead{display:none;}
+      .cmp-table tbody{display:flex;flex-direction:column;gap:14px;}
+      .cmp-table tr{display:block;background:var(--bg-raised);border:1px solid var(--line);border-radius:8px;padding:14px 16px;}
+      .cmp-table tr:nth-child(even) td{background:transparent;}
+      .cmp-table td{display:block;padding:8px 0;border-top:1px dashed color-mix(in srgb, var(--line) 80%, transparent);}
+      .cmp-table td:first-child{border-top:none;padding-top:0;padding-bottom:10px;font-family:var(--font-display);font-size:1.05rem;color:var(--fg);}
+      .cmp-table td[data-label]::before{content:attr(data-label);display:block;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;font-weight:700;color:var(--muted);margin-bottom:3px;}
+      .cmp-table td.win[data-label]::before{color:var(--teal);}
+    }
+
+    .rules-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:28px;}
+    @media (max-width:800px){.rules-grid{grid-template-columns:1fr;}}
+    .rule-box{background:var(--bg-raised);border:1px solid var(--line);border-radius:6px;padding:24px 22px;}
+    .rule-box h3{margin:8px 0 12px;font-size:1.2rem;}
+    .rule-box ul{margin:0;padding-left:18px;color:var(--muted);font-size:.94rem;}
+    .rule-box li{margin-bottom:8px;}
+
+    .gal-albums{display:grid;grid-template-columns:repeat(5, minmax(0,1fr));gap:14px;margin-top:24px;}
+    .gal-album{background:var(--bg-raised);border:1px solid color-mix(in srgb, var(--line) 85%, transparent);border-radius:10px;overflow:hidden;padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;transition:transform .2s ease, box-shadow .2s ease, border-color .2s ease;box-shadow:0 4px 14px rgba(11,27,54,.045);color:inherit;}
+    .gal-album:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(11,27,54,.10);border-color:var(--gold);}
+    .gal-album-media{position:relative;aspect-ratio:4/3;width:100%;overflow:hidden;background:var(--fg);}
+    .gal-album-media img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .45s ease;}
+    .gal-album:hover .gal-album-media img{transform:scale(1.05);}
+    .gal-album.is-poster .gal-album-media img{object-fit:contain;background:var(--fg);}
+    .gal-album-count{position:absolute;top:8px;right:8px;background:rgba(11,27,54,.76);color:#FFFFFF;font-size:.68rem;font-weight:700;letter-spacing:.05em;padding:3px 8px;border-radius:999px;border:1px solid rgba(255,253,246,.24);}
+    .gal-album-meta{padding:11px 12px;display:flex;align-items:center;justify-content:space-between;gap:6px;border-top:1px solid color-mix(in srgb, var(--line) 70%, transparent);}
+    .gal-album-meta strong{font-family:var(--font-display);font-size:.9rem;font-weight:700;color:var(--fg);line-height:1.25;}
+    .gal-album-meta .gal-arr{font-size:.82rem;color:var(--gold);font-weight:700;flex-shrink:0;transition:transform .18s ease;}
+    .gal-album:hover .gal-album-meta .gal-arr{transform:translateX(2px);}
+    .gal-swipe-hint{display:none;margin-top:10px;font-size:.76rem;color:var(--muted);letter-spacing:.02em;}
+    @media (max-width:980px){.gal-albums{grid-template-columns:repeat(3, minmax(0,1fr));}}
+    @media (max-width:640px){
+      .gal-albums{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;gap:10px;padding-bottom:6px;scrollbar-width:none;}
+      .gal-albums::-webkit-scrollbar{display:none;}
+      .gal-album{flex:0 0 64%;scroll-snap-align:start;}
+      .gal-album-meta{padding:9px 10px;}
+      .gal-album-meta strong{font-size:.86rem;}
+      .gal-swipe-hint{display:block;}
+    }
+    .lb-area-badge{display:inline-flex;align-items:center;gap:8px;font-size:.86rem;color:#E6EEF8;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);padding:6px 14px;border-radius:999px;min-width:0;}
+    .lb-area-badge strong{color:#FFFFFF;font-family:var(--font-display);font-weight:700;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
+    .lb-area-badge span.lb-sep{opacity:.5;}
+    .lb-thumbs{display:flex;gap:8px;overflow-x:auto;padding:8px 4px 4px;justify-content:safe center;max-width:100%;scrollbar-width:none;-ms-overflow-style:none;-webkit-overflow-scrolling:touch;}
+    .lb-thumbs::-webkit-scrollbar{display:none;}
+    .lb-thumb{flex:0 0 auto;width:54px;height:40px;border-radius:5px;overflow:hidden;border:2px solid transparent;padding:0;background:rgba(255,255,255,.08);cursor:pointer;opacity:.55;transition:opacity .15s ease, border-color .15s ease, transform .15s ease;}
+    .lb-thumb img{width:100%;height:100%;object-fit:cover;display:block;}
+    .lb-thumb:hover{opacity:.85;}
+    .lb-thumb.active{opacity:1;border-color:var(--mustard);transform:translateY(-1px);}
+    @media (max-width:600px){
+      .lb-area-badge{font-size:.76rem;padding:5px 10px;gap:6px;}
+      .lb-thumb{width:44px;height:34px;}
+    }
+
+    .lb-overlay{position:fixed;inset:0;z-index:100;background:rgba(8,20,40,.94);backdrop-filter:blur(8px);display:none;flex-direction:column;justify-content:space-between;padding:max(18px, env(safe-area-inset-top,0px)) max(18px, env(safe-area-inset-right,0px)) max(22px, env(safe-area-inset-bottom,0px)) max(18px, env(safe-area-inset-left,0px));touch-action:none;user-select:none;-webkit-user-select:none;}
+    .lb-overlay.open{display:flex;}
+    .lb-top{display:flex;align-items:center;justify-content:space-between;gap:14px;color:#F2F6FC;z-index:3;}
+    .lb-counter{font-family:var(--font-display);font-size:.9rem;font-weight:700;letter-spacing:.12em;color:var(--mustard);}
+    .lb-close{display:inline-flex;align-items:center;gap:8px;background:rgba(255,253,246,.12);border:1px solid rgba(255,253,246,.32);color:#FFFFFF;padding:9px 16px;border-radius:999px;font-family:var(--font-body);font-size:.86rem;font-weight:700;cursor:pointer;transition:background .18s ease,border-color .18s ease;}
+    .lb-close:hover{background:var(--terracotta);border-color:var(--terracotta);}
+    .lb-stage{position:relative;flex:1;display:flex;align-items:center;justify-content:center;min-height:0;margin-block:14px;cursor:grab;}
+    .lb-stage.dragging{cursor:grabbing;}
+    .lb-stage img{max-width:min(1080px, 100%);max-height:100%;object-fit:contain;border-radius:3px;box-shadow:0 24px 60px rgba(0,0,0,.55);pointer-events:none;}
+    .lb-nav{position:absolute;top:50%;transform:translateY(-50%);z-index:3;width:46px;height:46px;border-radius:50%;background:rgba(11,27,54,.65);border:1px solid rgba(255,253,246,.35);color:#FFFFFF;font-size:1.4rem;display:inline-flex;align-items:center;justify-content:center;cursor:pointer;transition:background .18s ease,border-color .18s ease;}
+    .lb-nav:hover{background:var(--terracotta);border-color:var(--terracotta);}
+    .lb-nav.prev{left:8px;}
+    .lb-nav.next{right:8px;}
+    @media (max-width:640px){.lb-nav{width:38px;height:38px;font-size:1.15rem;}}
+    .lb-bottom{text-align:center;color:#F2F6FC;max-width:680px;margin:0 auto;}
+    .lb-bottom strong{display:block;font-family:var(--font-display);font-size:1.1rem;margin-bottom:3px;}
+    .lb-bottom span{font-size:.88rem;opacity:.78;}
   </style>
 </head>
 <body>
@@ -602,7 +743,7 @@
       </a>
       <nav class="links" aria-label="Ana menü">
         <a href="kocluk.html">Eğitim Koçluğu</a>
-        <a href="olanaklar.html">Olanaklar</a>
+        <a href="#imkanlar">İmkanlar</a>
         <a href="#paketler">Üyelikler</a>
         <a href="puan-hesaplama.html">Puan Hesapla</a>
         <a href="rehber.html">Rehber</a>
@@ -616,7 +757,7 @@
     <div id="mobileMenu">
       <a href="kocluk.html">Eğitim Koçluğu</a>
       <a href="#hikaye">Hikaye</a>
-      <a href="olanaklar.html">Olanaklar</a>
+      <a href="#imkanlar">İmkanlar</a>
       <a href="#paketler">Üyelikler</a>
       <a href="puan-hesaplama.html">Puan Hesaplama Robotu</a>
       <a href="rehber.html">Çalışma &amp; Sınav Rehberi</a>
@@ -628,46 +769,46 @@
 <section class="hero-top" id="top">
   <div class="wrap">
     <div class="hero-head">
-      <h1>Her usta, bir zamanlar çıraktı.</h1>
-      <p>Nova Etüt Salonu’nda 12 yıla yayılan tecrübeli eğitim koçluğu hizmetimiz ile sessiz, ferah bireysel çalışma salonunu bir araya getiriyoruz. Başarı tesadüf değildir; doğru planlamanın ve düzenli emeğin sonucudur.</p>
+      <h1>Batman’da yeni nesil bireysel çalışma alanı.</h1>
+      <p>Sessiz ortam, kişiye özel masa ve profesyonel eğitim koçluğu.</p>
     </div>
   </div>
 
-  <!-- Yeni Editoryal Hero Banner İllüstrasyonları (01 · Çırak, 02 · Emek, 03 · Usta) -->
+  <!-- Gerçek Nova Etüt Salonu Fotoğraflarıyla Hero Banner -->
   <div class="slides" id="slides">
     <div class="slide active" data-i="0">
-      <img class="slide-art" src="assets/banner-ornek-1.jpg" alt="Çırak · Ham Madde: sabah güneşinde boş defter ve çalışma masası illüstrasyonu" />
+      <img class="slide-art" src="assets/nova-salon-hero.jpg" alt="Nova Etüt Salonu gerçek bireysel bölmeli çalışma salonu" />
       <div class="slide-scrim s1" aria-hidden="true"></div>
-      <div class="slide-content" style="color:#2A1E10;"><div class="wrap"><div class="inner">
-        <span class="slide-tag">Çırak</span>
-        <span class="slide-sub">Ham Madde</span>
-        <h2>Her Çalışma Boş Bir Sayfayla Başlar</h2>
-        <p>Masanız, kalemleriniz ve henüz işlenmemiş sabrınızla; gün burada, sessizce başlar.</p>
+      <div class="slide-content" style="color:#F2F6FC;"><div class="wrap"><div class="inner">
+        <span class="slide-tag">Nova Etüt Salonu</span>
+        <span class="slide-sub">Batman · Gültepe</span>
+        <h2>Sessiz Ortam, Kişiye Özel Bölmeli Masalar</h2>
+        <p>Günübirlik kalabalık olmadan, yalnızca düzenli aylık üyelerle korunan gerçek çalışma disiplini.</p>
         <a class="btn btn-solid" href="#iletisim">Ücretsiz Tanışma Günü</a>
       </div></div></div>
     </div>
 
     <div class="slide" data-i="1">
-      <img class="slide-art" src="assets/banner-ornek-2.jpg" alt="Emek · İşçilik: masa lambası altında odaklanarak ders çalışan öğrenci illüstrasyonu" />
+      <img class="slide-art" src="assets/WhatsApp Image 2026-12-19 at 18.52.12.jpeg" alt="Nova Etüt Salonu birebir eğitim koçluğu ve rehberlik odası" />
       <div class="slide-scrim s2" aria-hidden="true"></div>
-      <div class="slide-content" style="color:#F4EFDA;"><div class="wrap"><div class="inner">
-        <span class="slide-tag">Emek</span>
-        <span class="slide-sub">İşçilik</span>
-        <h2>Gerçek Ustalık, Günlük Tekrarda Saklıdır</h2>
-        <p>Birebir koçluk ve deneme takibiyle; emeğinizi her gün biraz daha ileri taşıyoruz.</p>
-        <a class="btn btn-teal" href="#hikaye">Yolculuğu İncele</a>
+      <div class="slide-content" style="color:#F2F6FC;"><div class="wrap"><div class="inner">
+        <span class="slide-tag">Eğitim Koçluğu</span>
+        <span class="slide-sub">12 Yıllık Tecrübe</span>
+        <h2>Kişiye Özel Haftalık Program ve Deneme Analizi</h2>
+        <p>Birebir koçluk ve düzenli ödev takibiyle YKS, LGS ve KPSS sürecini somut verilerle yönetin.</p>
+        <a class="btn btn-solid" href="kocluk.html">Koçluk Sistemini İncele</a>
       </div></div></div>
     </div>
 
     <div class="slide" data-i="2">
-      <img class="slide-art" src="assets/banner-ornek-3.jpg" alt="Usta · Eser: kütüphane kemerlerinden altın gün doğumuna yükselen öğrenci illüstrasyonu" />
+      <img class="slide-art" src="assets/giris (1).jpeg" alt="Nova Etüt Salonu Gültepe Efa Life A Blok gerçek dış cephe girişi" />
       <div class="slide-scrim s3" aria-hidden="true"></div>
-      <div class="slide-content" style="color:#FFF6E8;"><div class="wrap"><div class="inner">
-        <span class="slide-tag">Usta</span>
-        <span class="slide-sub">Eser</span>
-        <h2>Sonuç, Sabırla İşlenmiş Bir Emeğin Eseridir</h2>
-        <p>Deneme kulübü ve düzenli takiple; emeğiniz zamanla kendi eserinize dönüşür.</p>
-        <a class="btn btn-solid" href="olanaklar.html">Donanımı Gör</a>
+      <div class="slide-content" style="color:#FFFFFF;"><div class="wrap"><div class="inner">
+        <span class="slide-tag">Gültepe · Efa Life</span>
+        <span class="slide-sub">Merkezi &amp; Ferah Konum</span>
+        <h2>Her Masada Priz, Kafeterya ve Mescit Bir Arada</h2>
+        <p>Aşık Veysel Bulvarı üzerinde kolay ulaşım, izole mola alanı ve uzun saatlere uygun ergonomi.</p>
+        <a class="btn btn-solid" href="#imkanlar">İmkanları Gör</a>
       </div></div></div>
     </div>
 
@@ -702,6 +843,276 @@
     </div>
   </div>
 </section>
+
+<!-- İMKANLAR BÖLÜMÜ (Eski Olanaklar Sayfası) -->
+<div id="imkanlar">
+  <section class="fac-hero">
+    <div class="wrap">
+      <p class="eyebrow">İmkanlar &amp; Donanım</p>
+      <h2>Odaklanmayı kolaylaştıran somut donanım ve mekân düzeni.</h2>
+      <p class="lead">Nova Etüt Salonu olarak, süslü sloganları değil, gün boyu masada otururken gerçekten ihtiyaç duyulan ayrıntılara önem veririz: Geniş bölmeli masa, kişisel priz, ortopedik sandalye, izole mola alanı ve günübirlik kalabalık olmadan korunan sessizlik.</p>
+
+      <div class="hero-stats">
+        <div class="stat-box">
+          <span>Çalışma Saatleri</span>
+          <strong>09:00 – 22:00</strong>
+          <small>Salı – Pazar açık · Pazartesi kapalı</small>
+        </div>
+        <div class="stat-box">
+          <span>Üyelik Düzeni</span>
+          <strong>Yalnızca Aylık</strong>
+          <small>Günübirlik giriş-çıkış alınmaz</small>
+        </div>
+        <div class="stat-box">
+          <span>Masa Donanımı</span>
+          <strong>Bölmeli + Prizli</strong>
+          <small>Her masada bağımsız enerji</small>
+        </div>
+        <div class="stat-box">
+          <span>Ortak Alanlar</span>
+          <strong>Kafeterya &amp; Mescit</strong>
+          <small>Salondan ayrılmadan tüm ihtiyaçlar</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="alanlar">
+    <div class="wrap">
+      <p class="eyebrow">Bölüm Bölüm İnceleme</p>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.3rem);margin:12px 0 8px;">Salonu gelmeden önce yakından tanıyın</h2>
+      <p class="lead" style="margin:0;">İncelemek istediğiniz bölümü seçin; fotoğrafını ve teknik özelliklerini görün:</p>
+
+      <div class="space-tabs" role="tablist" aria-label="Salon bölümleri">
+        <button type="button" class="s-tab active" role="tab" aria-selected="true" data-space="salon">01 · Çalışma Salonu</button>
+        <button type="button" class="s-tab" role="tab" aria-selected="false" data-space="masa">02 · Masa &amp; Priz Detayı</button>
+        <button type="button" class="s-tab" role="tab" aria-selected="false" data-space="kafeterya">03 · Kafeterya &amp; Mola</button>
+        <button type="button" class="s-tab" role="tab" aria-selected="false" data-space="kocluk">04 · Koçluk Odası</button>
+      </div>
+
+      <div class="space-stage" id="spaceStage" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <section class="sec" id="donanim-listesi">
+    <div class="wrap">
+      <div class="spec-layout">
+        <div class="spec-intro">
+          <p class="eyebrow">Teknik &amp; Fiziki İmkânlar</p>
+          <h2 style="font-size:clamp(1.6rem,3vw,2.25rem);margin:12px 0 10px;">Masada geçirilen uzun saatler için 8 temel standart</h2>
+          <p class="lead" style="margin:0;">Her ayrıntı, öğrencinin dikkatini bölen küçük engelleri ortadan kaldırmak için planlandı.</p>
+          <div class="spec-note">Günübirlik giriş-çıkış olmadan, yalnızca düzenli aylık üyelik sistemiyle korunan çalışma kültürü.</div>
+        </div>
+
+        <div class="feat-grid">
+          <div class="feat-card is-open">
+            <span class="feat-num">01 · Masa Alanı</span>
+            <div class="feat-body">
+              <h3>Geniş Bölmeli Masa</h3>
+              <p>Aynı anda soru bankası, defter, deneme kitapçığı ve tabletin rahatça sığabileceği geniş çalışma yüzeyi ve yan mahremiyet panelleri.</p>
+            </div>
+          </div>
+          <div class="feat-card">
+            <span class="feat-num">02 · Enerji</span>
+            <div class="feat-body">
+              <h3>Her Masada Kişisel Priz</h3>
+              <p>Priz aramak veya uzatma kablosu taşımak yok; dizüstü bilgisayar ve tabletiniz için her çalışma kabininde doğrudan priz noktası.</p>
+            </div>
+          </div>
+          <div class="feat-card">
+            <span class="feat-num">03 · Ergonomi</span>
+            <div class="feat-body">
+              <h3>Ortopedik Fileli Sandalye</h3>
+              <p>8–10 saatlik yoğun sınav hazırlığında bel ve sırt konforunu destekleyen, nefes alan fileli sırt yapısına sahip sandalyeler.</p>
+            </div>
+          </div>
+          <div class="feat-card">
+            <span class="feat-num">04 · Ses Yalıtımı</span>
+            <div class="feat-body">
+              <h3>Denetimli Sessizlik</h3>
+              <p>Günübirlik ziyaretçi sirkülasyonu olmadan, yalnızca düzenli aylık üyelerin oluşturduğu sakin ve saygılı çalışma kültürü.</p>
+            </div>
+          </div>
+          <div class="feat-card">
+            <span class="feat-num">05 · Bağlantı</span>
+            <div class="feat-body">
+              <h3>Yüksek Hızlı İnternet</h3>
+              <p>Online konu anlatımları, PDF soru çözümleri ve dijital deneme analizleri için kesintisiz sınırsız internet altyapısı.</p>
+            </div>
+          </div>
+          <div class="feat-card">
+            <span class="feat-num">06 · İklimlendirme</span>
+            <div class="feat-body">
+              <h3>Klimalı Ferah Ortam</h3>
+              <p>Batman’ın sıcak yaz ve soğuk kış dönemlerinde çalışma verimini düşürmeyen dengeli ısıtma, soğutma ve havalandırma düzeni.</p>
+            </div>
+          </div>
+          <div class="feat-card">
+            <span class="feat-num">07 · Dinlenme</span>
+            <div class="feat-body">
+              <h3>İzole Kafeterya Alanı</h3>
+              <p>Çalışma salonunun sessizliğini bozmamak için ayrı kurgulanmış, gün ışığı alan ferah masa düzenine sahip mola bölümü.</p>
+            </div>
+          </div>
+          <div class="feat-card">
+            <span class="feat-num">08 · İbadet</span>
+            <div class="feat-body">
+              <h3>Salon İçi Mescit</h3>
+              <p>Gün boyu binadan dışarı çıkmadan vakit kaybetmeden kullanabileceğiniz temiz, sakin ve ayrı mescit alanı.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="karsilastirma">
+    <div class="wrap">
+      <p class="eyebrow">Gerçekçi Karşılaştırma</p>
+      <h2 style="font-size:clamp(1.5rem,2.8vw,2.15rem);margin:12px 0 8px;">Ev, kafe ve etüt salonu farkı</h2>
+      <p class="lead" style="margin:0;">Neden birçok öğrenci evdeki konforuna rağmen dışarıda düzenli bir çalışma masasına ihtiyaç duyar?</p>
+
+      <div class="cmp-wrap">
+        <table class="cmp-table">
+          <thead>
+            <tr>
+              <th>Kriter</th>
+              <th>Ev Ortamı</th>
+              <th>Kafe / Ortak Alan</th>
+              <th>Nova Etüt Salonu</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Ses ve Dikkat Kontrolü</strong></td>
+              <td data-label="Ev Ortamı">Aile, misafir ve telefon bölünmeleri sık yaşanır</td>
+              <td data-label="Kafe / Ortak Alan">Müzik, sipariş ve sohbet gürültüsü yüksektir</td>
+              <td class="win" data-label="Nova Etüt Salonu">Yalnızca aylık üyelerle korunan tam sessizlik</td>
+            </tr>
+            <tr>
+              <td><strong>Masa &amp; Priz Düzeni</strong></td>
+              <td data-label="Ev Ortamı">Yatak/koltukla iç içe geçip uykuyu tetikler</td>
+              <td data-label="Kafe / Ortak Alan">Küçük masalar ve sınırlı priz sorunu</td>
+              <td class="win" data-label="Nova Etüt Salonu">Bölmeli geniş masa + her masada bağımsız priz</td>
+            </tr>
+            <tr>
+              <td><strong>Sabit Masa İmkânı</strong></td>
+              <td data-label="Ev Ortamı">Her gün yeniden toplanma gereği</td>
+              <td data-label="Kafe / Ortak Alan">Yer bulamama ve her gün masa taşıma</td>
+              <td class="win" data-label="Nova Etüt Salonu">Sabit Masa üyeliğiyle kişiye özel ayrılmış alan</td>
+            </tr>
+            <tr>
+              <td><strong>Mola &amp; İbadet İhtiyacı</strong></td>
+              <td data-label="Ev Ortamı">Mola süresi kolayca 1–2 saate uzar</td>
+              <td data-label="Kafe / Ortak Alan">Sürekli harcama ve kalabalık baskısı</td>
+              <td class="win" data-label="Nova Etüt Salonu">İzole kafeterya + mescit ile kontrollü kısa molalar</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec" id="galeri">
+    <div class="wrap">
+      <p class="eyebrow">Salondan Kareler</p>
+      <h2 style="font-size:clamp(1.6rem,3vw,2.3rem);margin:12px 0 10px;">Gelmeden önce her bölümü ayrı ayrı inceleyin</h2>
+      <p class="lead" style="margin:0;">İncelemek istediğiniz alana dokunun; o bölümün tüm fotoğrafları galeri olarak açılsın.</p>
+
+      <div class="gal-albums" id="galleryAlbums">
+        <button type="button" class="gal-album" data-area="salon" aria-label="Çalışma Salonu galerisini aç">
+          <div class="gal-album-media">
+            <img src="assets/calisma salonu (11).jpeg" alt="Nova Etüt Salonu Çalışma Salonu" loading="lazy" />
+            <span class="gal-album-count">15 fotoğraf</span>
+          </div>
+          <div class="gal-album-meta">
+            <strong>Çalışma Salonu</strong>
+            <span class="gal-arr" aria-hidden="true">→</span>
+          </div>
+        </button>
+
+        <button type="button" class="gal-album" data-area="kafeterya" aria-label="Kafeterya ve Mola galerisini aç">
+          <div class="gal-album-media">
+            <img src="assets/kafeterya (5).jpeg" alt="Nova Etüt Salonu Kafeterya ve Mola Alanı" loading="lazy" />
+            <span class="gal-album-count">5 fotoğraf</span>
+          </div>
+          <div class="gal-album-meta">
+            <strong>Kafeterya &amp; Mola</strong>
+            <span class="gal-arr" aria-hidden="true">→</span>
+          </div>
+        </button>
+
+        <button type="button" class="gal-album" data-area="kocluk" aria-label="Koçluk ve Karşılama galerisini aç">
+          <div class="gal-album-media">
+            <img src="assets/WhatsApp Image 2026-12-19 at 18.52.12.jpeg" alt="Nova Etüt Salonu Koçluk ve Karşılama" loading="lazy" />
+            <span class="gal-album-count">2 fotoğraf</span>
+          </div>
+          <div class="gal-album-meta">
+            <strong>Koçluk &amp; Karşılama</strong>
+            <span class="gal-arr" aria-hidden="true">→</span>
+          </div>
+        </button>
+
+        <button type="button" class="gal-album" data-area="giris" aria-label="Dış Cephe ve Giriş galerisini aç">
+          <div class="gal-album-media">
+            <img src="assets/giris (1).jpeg" alt="Nova Etüt Salonu Dış Cephe ve Giriş" loading="lazy" />
+            <span class="gal-album-count">4 fotoğraf</span>
+          </div>
+          <div class="gal-album-meta">
+            <strong>Dış Cephe &amp; Giriş</strong>
+            <span class="gal-arr" aria-hidden="true">→</span>
+          </div>
+        </button>
+
+        <button type="button" class="gal-album is-poster" data-area="afisler" aria-label="Duyurular ve Afişler galerisini aç">
+          <div class="gal-album-media">
+            <img src="assets/reklam afisleri (1).jpeg" alt="Nova Etüt Salonu Duyurular ve Afişler" loading="lazy" />
+            <span class="gal-album-count">7 fotoğraf</span>
+          </div>
+          <div class="gal-album-meta">
+            <strong>Duyurular &amp; Afişler</strong>
+            <span class="gal-arr" aria-hidden="true">→</span>
+          </div>
+        </button>
+      </div>
+      <p class="gal-swipe-hint">← Diğer alanları görmek için yana kaydırın →</p>
+    </div>
+  </section>
+
+  <section class="sec" id="kurallar">
+    <div class="wrap">
+      <p class="eyebrow">Düzen &amp; Ziyaret</p>
+      <h2 style="font-size:clamp(1.5rem,2.8vw,2.15rem);margin:12px 0 8px;">Herkesin verimini koruyan basit ilkeler</h2>
+
+      <div class="rules-grid">
+        <div class="rule-box">
+          <span class="eyebrow">Salon Kuralları</span>
+          <h3>Sessizlik bizim ortak güvencemizdir</h3>
+          <ul>
+            <li>Çalışma salonu içinde telefon görüşmesi yapılmaz; cihazlar sessiz modda kullanılır.</li>
+            <li>Yiyecek ve içecek molaları yalnızca izole kafeterya alanında yapılır.</li>
+            <li>Günübirlik giriş alınmaz; düzenli aylık standart veya sabit masa üyeliği ile çalışılır.</li>
+            <li>Online ders dinlerken mutlaka kulaklık kullanılır.</li>
+          </ul>
+        </div>
+
+        <div class="rule-box">
+          <span class="eyebrow">Ulaşım &amp; Yerinde Görme</span>
+          <h3>Karar vermeden önce masaları görün</h3>
+          <ul>
+            <li><strong>Adres:</strong> Gültepe Mah. Aşık Veysel Bulvarı, Efa Life A Blok Altı, No:49AB (Petrol City Arkası · Özmar Yanı).</li>
+            <li><strong>Toplu Taşıma:</strong> Beyaz, Mor, Sarı minibüsler veya 1A ve 1B otobüsleriyle doğrudan ulaşabilirsiniz.</li>
+            <li><strong>Saatler:</strong> Salı–Pazar 09:00–22:00 (Pazartesi kapalı).</li>
+          </ul>
+          <div style="margin-top:16px;display:flex;gap:10px;flex-wrap:wrap;">
+            <a class="btn btn-solid btn-sm" href="https://wa.me/905446412172?text=Merhaba%2C%20Nova%20Et%C3%BCt%20Salonu%20masalar%C4%B1n%C4%B1%20ve%20imkanlar%C4%B1n%C4%B1%20yerinde%20g%C3%B6rmek%20i%C3%A7in%20gelmek%20istiyorum." target="_blank" rel="noopener">WhatsApp’tan Randevu Al</a>
+            <a class="btn btn-line btn-sm" href="https://www.google.com/maps/place/Nova+Et%C3%BCt+Salonu/@37.923709,41.1408624,17z/data=!3m1!4b1!4m6!3m5!1s0x400b47c8423adc7f:0x4d226417183c36df!8m2!3d37.923709!4d41.1408624!16s%2Fg%2F11z_y91cr1" target="_blank" rel="noopener">Haritada Aç</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
 
 <section class="sec" id="hikaye">
   <div class="wrap intro-grid">
@@ -792,7 +1203,7 @@
         <span>· Deneyiminizi paylaşarak diğer öğrencilere yol gösterebilirsiniz.</span>
       </div>
       <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
-        <a class="btn btn-teal" style="padding:8px 15px;font-size:.82rem;" href="https://maps.app.goo.gl/WmnmSVj6D8cphxf48" target="_blank" rel="noopener">Google Profilini Aç →</a>
+        <a class="btn btn-teal" style="padding:8px 15px;font-size:.82rem;" href="https://www.google.com/maps/place/Nova+Et%C3%BCt+Salonu/@37.923709,41.1408624,17z/data=!3m1!4b1!4m6!3m5!1s0x400b47c8423adc7f:0x4d226417183c36df!8m2!3d37.923709!4d41.1408624!16s%2Fg%2F11z_y91cr1" target="_blank" rel="noopener">Google Profilini Aç →</a>
       </div>
     </div>
     <p class="rev-status" id="gRevStatus"></p>
@@ -814,7 +1225,7 @@
     <div class="ig-grid" id="igFeedGrid" aria-live="polite">
       <a class="ig-card" href="https://www.instagram.com/nova.etutmerkezi/" target="_blank" rel="noopener">
         <div class="ig-media">
-          <img src="assets/nova-salon.jpg" alt="Nova Etüt Salonu bireysel çalışma alanı" loading="lazy" />
+          <img src="assets/calisma salonu (11).jpeg" alt="Nova Etüt Salonu bireysel çalışma alanı" loading="lazy" />
           <span class="ig-badge">Instagram</span>
         </div>
         <div class="ig-body">
@@ -825,7 +1236,7 @@
 
       <a class="ig-card" href="https://www.instagram.com/nova.etutmerkezi/" target="_blank" rel="noopener">
         <div class="ig-media">
-          <img src="assets/nova-salon-detay.jpg" alt="Her masada kişisel priz ve ergonomik sandalye" loading="lazy" />
+          <img src="assets/calisma salonu (5).jpeg" alt="Her masada kişisel priz ve ergonomik sandalye" loading="lazy" />
           <span class="ig-badge">Instagram</span>
         </div>
         <div class="ig-body">
@@ -836,7 +1247,7 @@
 
       <a class="ig-card" href="https://www.instagram.com/nova.etutmerkezi/" target="_blank" rel="noopener">
         <div class="ig-media">
-          <img src="assets/banner-ornek-2.jpg" alt="12 yıllık tecrübeli uzman eğitim koçluğu" loading="lazy" />
+          <img src="assets/WhatsApp Image 2026-12-19 at 18.52.12.jpeg" alt="12 yıllık tecrübeli uzman eğitim koçluğu" loading="lazy" />
           <span class="ig-badge">Instagram</span>
         </div>
         <div class="ig-body">
@@ -890,7 +1301,7 @@
       </div>
       <div class="hm-cta-row">
         <a class="btn btn-solid" href="https://wa.me/905446412172?text=Merhaba%2C%20Nova%20Et%C3%BCt%20Salonu%20hakk%C4%B1nda%20bilgi%20almak%20ve%20salonunuzu%20yerinde%20g%C3%B6rmek%20istiyorum." target="_blank" rel="noopener">WhatsApp’tan Yazın</a>
-        <a class="btn btn-line" href="https://maps.app.goo.gl/WmnmSVj6D8cphxf48" target="_blank" rel="noopener">Google Haritalar / Yol Tarifi</a>
+        <a class="btn btn-line" href="https://www.google.com/maps/place/Nova+Et%C3%BCt+Salonu/@37.923709,41.1408624,17z/data=!3m1!4b1!4m6!3m5!1s0x400b47c8423adc7f:0x4d226417183c36df!8m2!3d37.923709!4d41.1408624!16s%2Fg%2F11z_y91cr1" target="_blank" rel="noopener">Google Haritalar / Yol Tarifi</a>
       </div>
       <p class="hm-ig">
         Instagram: <a href="https://www.instagram.com/nova.etutmerkezi/" target="_blank" rel="noopener" style="font-weight:700;color:var(--teal);">@nova.etutmerkezi</a>
@@ -967,7 +1378,7 @@
         <p>Gültepe Mah. Aşık Veysel Bulvarı, Efa Life A Blok Altı, No:49AB, Merkez / Batman.</p>
         <div class="copy-row" style="margin-top:16px;">
           <span>0544 641 21 72</span>
-          <button class="copy-btn" type="button" style="border-color:rgba(244,239,218,.35);color:inherit;" onclick="copyText('05446412172', this)">Kopyala</button>
+          <button class="copy-btn" type="button" style="border-color:rgba(242,246,252,.35);color:inherit;" onclick="copyText('05446412172', this)">Kopyala</button>
         </div>
       </div>
       <div>
@@ -976,7 +1387,7 @@
           <li><a href="kocluk.html">Eğitim Koçluğu</a></li>
           <li><a href="#hikaye">Hikaye</a></li>
           <li><a href="index.html#paketler">Üyelikler</a></li>
-          <li><a href="olanaklar.html">Olanaklar</a></li>
+          <li><a href="#imkanlar">İmkanlar</a></li>
           <li><a href="puan-hesaplama.html">Puan Hesaplama Robotu</a></li>
           <li><a href="rehber.html">Çalışma &amp; Sınav Rehberi</a></li>
           <li><a href="kvkk.html">KVKK</a></li>
@@ -1214,6 +1625,28 @@
     <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 18l8.5-6L6 6v12zM16 6v12h2V6h-2z"/></svg>
   </button>
   <button type="button" class="mp-btn" id="mpClose" aria-label="Müziği kapat">×</button>
+</div>
+
+<!-- Tam Ekran Galeri Lightbox -->
+<div class="lb-overlay" id="galleryLightbox" role="dialog" aria-modal="true" aria-label="Salon fotoğraf galerisi">
+  <div class="lb-top">
+    <div class="lb-area-badge" aria-live="polite">
+      <strong id="lbAreaLabel">Çalışma Salonu</strong>
+      <span class="lb-sep">görüntüleniyor</span>
+      <span class="lb-counter" id="lbCounter">01 / 15</span>
+    </div>
+    <button type="button" class="lb-close" id="lbClose" aria-label="Galeriyi kapat">Kapat ×</button>
+  </div>
+  <div class="lb-stage" id="lbStage">
+    <button type="button" class="lb-nav prev" id="lbPrev" aria-label="Önceki fotoğraf">‹</button>
+    <img id="lbImg" src="" alt="" />
+    <button type="button" class="lb-nav next" id="lbNext" aria-label="Sonraki fotoğraf">›</button>
+  </div>
+  <div class="lb-bottom">
+    <strong id="lbTitle"></strong>
+    <span id="lbDesc"></span>
+    <div class="lb-thumbs" id="lbThumbs" aria-label="Alan fotoğrafları"></div>
+  </div>
 </div>
 
 <script>
@@ -2020,7 +2453,7 @@
   (function(){
     // Kurulum sonrası reviews_apps_script.gs Web App URL'sini buraya yapıştırın:
     var NOVA_REVIEWS_API = '';
-    var MAPS_URL = 'https://maps.app.goo.gl/WmnmSVj6D8cphxf48';
+    var MAPS_URL = 'https://www.google.com/maps/place/Nova+Et%C3%BCt+Salonu/@37.923709,41.1408624,17z/data=!3m1!4b1!4m6!3m5!1s0x400b47c8423adc7f:0x4d226417183c36df!8m2!3d37.923709!4d41.1408624!16s%2Fg%2F11z_y91cr1';
     var CACHE_KEY = 'nova_greviews_cache_v2';
     var CACHE_TTL_MS = 60 * 60 * 1000;
 
@@ -2058,8 +2491,36 @@
         author: 'Zezee',
         rating: 5,
         relativeTime: 'Google Haritalar · Öğrenci',
-        text: 'Gültepe’de ders çalışmak için böyle bir yerin açılmasına gerçekten çok sevindim. Çalışma masaları, sandalyeleri ve sessiz ortamıyla insanın dersine odaklanmasını kolaylaştırıyor. Özellikle sakinliği ve düzeni çok hoşuma gitti. İlk öğrencisi olmak da benim için çok iyi bir şans oldu.',
+        text: 'Gültepe’de ders çalışmak için böyle bir yerin açılmasına gerçekten çok sevindim. Çalışma masaları sandalyeleri ve sessiz ortamıyla insanın dersine odaklanmasını kolaylaştırıyor. Özellikle sakinliği ve düzeni çok hoşuma gitti. İlk öğrencisi olmak da benim için çok iyi bir şans oldu. Umarım uzun yıllar Gültepe’ye böyle güzel bir hizmet sunmaya devam eder.',
         url: 'https://maps.app.goo.gl/3gztBvyMAYvzDa1V8'
+      },
+      {
+        author: 'Mahsun Batmanlı',
+        rating: 5,
+        relativeTime: 'Google Haritalar · Öğrenci',
+        text: 'Yeni gelecek olan arkadaşlar için yorum yazdım. Sandalyeleri çok rahat. Etüt masası geniş laptop açtım yanına kitap ve not defterimi koydum bana çok yeterli geldi. Masa düzeni sıkışık değil çok iyi koridor geniş. Sessiz sıcak bir ortam var rahat çalışma imkanı sunuyor. Eğitim koçu çok tecrübeli ilgileniyorlar çok. Tavsiyemdir.',
+        url: MAPS_URL
+      },
+      {
+        author: 'MET MET',
+        rating: 5,
+        relativeTime: 'Google Haritalar · Öğrenci',
+        text: 'Gültepe mahallesinde çok etüt değiştirdim. Burayı denedikten sonra buradaki sıcak ortamı samimiyeti ve özellikle eğitim koçunun ilgi alaka ve bilgisi çok üst düzeyde. Her konuda yardımcı oluyor sağolsun. Masa sandalyeler güzel rahatsız etmiyor. Etüt ortamı sessiz sakin çok güzel çalışma ortamı var. İlgi alaka ve bize bu ortamı sağladığınız için teşekkürler Nova Etüt Salonu.',
+        url: MAPS_URL
+      },
+      {
+        author: 'meryem çağır',
+        rating: 5,
+        relativeTime: 'Google Haritalar · Öğrenci',
+        text: 'Gültepe’de böyle güzel bir etüt merkezi olması gerçekten çok iyi! Masalar ve sandalyeler oldukça rahat, ortam ferah ve en önemlisi ders çalışırken ihtiyaç duyulan sessizlik fazlasıyla mevcut. İlk öğrencisi olmak da benim için ayrı bir güzel oldu. Ders çalışmak için huzurlu ve verimli bir ortam arayanlara kesinlikle tavsiye ederim.',
+        url: MAPS_URL
+      },
+      {
+        author: 'berryy',
+        rating: 5,
+        relativeTime: 'Google Haritalar · Öğrenci',
+        text: 'Gültepe’de etüt salonu arıyorsanız tam yerindesiniz harika geniş bir alan çalışmak için çok güzel bir yer (ayrıca hoca da çok ilgili).',
+        url: MAPS_URL
       },
       {
         author: 'Murat C. Mutlu',
@@ -2517,6 +2978,245 @@
         }
       })
       .catch(function(){});
+  })();
+
+  // İmkanlar Bölümü: İnteraktif Alan Keşfi + Lightbox + Mobil Akordeon
+  (function(){
+    var SPACES = {
+      salon: {
+        img: 'assets/calisma salonu (11).jpeg',
+        alt: 'Nova Etüt Salonu geniş bölmeli bireysel çalışma masaları',
+        eyebrow: '01 · Ana Çalışma Salonu',
+        title: 'Geniş, ferah ve bölmeli bireysel düzen',
+        desc: 'Çalışma salonumuzda masalar arası geçiş mesafesi geniştir; her öğrenci kendi bölmeli alanında görsel dikkat dağıtıcılardan uzak çalışır.',
+        specs: ['Aylık Standart ve Sabit Masa üyelik seçenekleri','Klimalı, aydınlık ve denetimli sessiz ortam','Günübirlik ziyaretçi sirkülasyonu olmadan istikrarlı düzen']
+      },
+      masa: {
+        img: 'assets/calisma salonu (5).jpeg',
+        alt: 'Nova Etüt Salonu kişisel prizli çalışma masası detayı',
+        eyebrow: '02 · Masa & Priz Detayı',
+        title: 'Her masada bağımsız priz ve ergonomik oturum',
+        desc: 'Uzun saatler boyu tablet, dizüstü bilgisayar ve kitaplarla çalışan öğrenciler için priz arama ve dar masa sorunu tamamen ortadan kaldırılmıştır.',
+        specs: ['Her çalışma kabininde kişisel elektrik prizi','Yan mahremiyet panelleriyle bölünmüş geniş masa','Bel destekli ortopedik fileli sandalye']
+      },
+      kafeterya: {
+        img: 'assets/kafeterya (5).jpeg',
+        alt: 'Nova Etüt Salonu gün ışığı alan kafeterya ve dinlenme alanı',
+        eyebrow: '03 · Mola & Dinlenme',
+        title: 'Çalışma sessizliğinden izole edilmiş kafeterya',
+        desc: 'Kafeterya bölümü çalışma salonundan fiziksel olarak ayrıdır; mola verdiğinizde nefes alabilir, diğer öğrencilerin odaklanmasını bozmadan dinlenebilirsiniz.',
+        specs: ['Gün ışığı alan ferah ve temiz oturma düzeni','Çalışma salonuyla ses izolasyonu','Kısa molalar sonrası masaya hızlı dönüş']
+      },
+      kocluk: {
+        img: 'assets/WhatsApp Image 2026-12-19 at 18.52.12.jpeg',
+        alt: 'Nova Etüt Salonu birebir eğitim koçluğu odası',
+        eyebrow: '04 · Opsiyonel Destek',
+        title: 'Ayrı birebir rehberlik ve koçluk odası',
+        desc: 'Haftalık program planlama, ödev kontrolü ve deneme analizi görüşmeleri salondan ayrı bu odada yapılır.',
+        specs: ['12 yıllık tecrübeli eğitim koçu ile yüz yüze görüşme','Veli bilgilendirme ve tanışma toplantıları için uygun alan','Salondaki sessizliği kesinlikle etkilemeyen konum']
+      }
+    };
+
+    var stage = document.getElementById('spaceStage');
+    function renderSpace(key){
+      if(!stage) return;
+      var s = SPACES[key] || SPACES.salon;
+      stage.innerHTML =
+        '<div class="space-img-wrap"><img src="' + s.img + '" alt="' + s.alt + '" /></div>' +
+        '<div class="space-info">' +
+          '<div>' +
+            '<p class="eyebrow">' + s.eyebrow + '</p>' +
+            '<h3>' + s.title + '</h3>' +
+            '<p>' + s.desc + '</p>' +
+            '<ul class="spec-list">' + s.specs.map(function(x){ return '<li>' + x + '</li>'; }).join('') + '</ul>' +
+          '</div>' +
+          '<div style="display:flex;gap:10px;flex-wrap:wrap;">' +
+            '<a class="btn btn-teal btn-sm" href="#paketler">Üyelik Seçeneklerini Gör →</a>' +
+          '</div>' +
+        '</div>';
+    }
+    document.querySelectorAll('.s-tab').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        document.querySelectorAll('.s-tab').forEach(function(b){
+          var on = (b === btn);
+          b.classList.toggle('active', on);
+          b.setAttribute('aria-selected', String(on));
+        });
+        renderSpace(btn.dataset.space);
+      });
+    });
+    renderSpace('salon');
+
+    var GALLERY_AREAS = {
+      salon: {
+        label: 'Çalışma Salonu',
+        desc: 'Bölmeli geniş masalar, ergonomik fileli sandalyeler, her masada kişisel priz ve sessiz çalışma ortamı.',
+        items: [
+          'assets/calisma salonu (11).jpeg','assets/calisma salonu (2).jpeg','assets/calisma salonu (3).jpeg','assets/calisma salonu (4).jpeg',
+          'assets/calisma salonu (5).jpeg','assets/calisma salonu (6).jpeg','assets/calisma salonu (7).jpeg','assets/calisma salonu (8).jpeg',
+          'assets/calisma salonu (9).jpeg','assets/calisma salonu (10).jpeg','assets/calisma salonu (12).jpeg','assets/calisma salonu (13).jpeg',
+          'assets/calisma salonu (14).jpeg','assets/calisma salonu (15).jpeg','assets/calisma salonu (21).jpeg'
+        ]
+      },
+      kafeterya: {
+        label: 'Kafeterya & Mola',
+        desc: 'Çalışma salonundan izole, gün ışığı alan ferah dinlenme ve mola bölümü.',
+        items: [
+          'assets/kafeterya (5).jpeg','assets/kafeterya (1).jpeg','assets/kafeterya (2).jpeg','assets/kafeterya (3).jpeg','assets/kafeterya (4).jpeg'
+        ]
+      },
+      kocluk: {
+        label: 'Koçluk & Karşılama',
+        desc: 'Birebir eğitim koçluğu, haftalık program planlama ve veli görüşme alanı.',
+        items: [
+          'assets/WhatsApp Image 2026-12-19 at 18.52.12.jpeg','assets/WhatsApp Image 2026-12-19 at 18.52.12 (1).jpeg'
+        ]
+      },
+      giris: {
+        label: 'Dış Cephe & Giriş',
+        desc: 'Gültepe Mah. Aşık Veysel Bulvarı, Efa Life A Blok Altı merkezi giriş.',
+        items: [
+          'assets/giris (1).jpeg','assets/giris (2).jpeg','assets/giris (3).jpeg','assets/giris (4).jpeg'
+        ]
+      },
+      afisler: {
+        label: 'Duyurular & Afişler',
+        desc: 'Nova Etüt Salonu program, koçluk ve tanıtım afişlerimiz.',
+        isPoster: true,
+        items: [
+          'assets/reklam afisleri (1).jpeg','assets/reklam afisleri (2).jpeg','assets/reklam afisleri (4).jpeg',
+          'assets/reklam afisleri (5).jpeg','assets/reklam afisleri (6).jpeg','assets/reklam afisleri (7).jpeg',
+          'assets/reklam afisleri (8).jpeg'
+        ]
+      }
+    };
+
+    var activeAreaKey = 'salon';
+    var gallery = [];
+    var lb = document.getElementById('galleryLightbox');
+    var lbImg = document.getElementById('lbImg');
+    var lbAreaLabel = document.getElementById('lbAreaLabel');
+    var lbCounter = document.getElementById('lbCounter');
+    var lbTitle = document.getElementById('lbTitle');
+    var lbDesc = document.getElementById('lbDesc');
+    var lbStage = document.getElementById('lbStage');
+    var lbThumbs = document.getElementById('lbThumbs');
+    var idx = 0;
+
+    function pad2(n){ return (n < 10 ? '0' : '') + n; }
+    function esc(s){
+      return String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+    }
+
+    function renderThumbs(){
+      if(!lbThumbs) return;
+      lbThumbs.innerHTML = gallery.map(function(item, i){
+        return '<button type="button" class="lb-thumb' + (i === idx ? ' active' : '') + '" data-tidx="' + i + '" aria-label="' + esc(item.title) + '">' +
+          '<img src="' + esc(item.src) + '" alt="" loading="lazy" />' +
+        '</button>';
+      }).join('');
+      lbThumbs.querySelectorAll('.lb-thumb').forEach(function(btn){
+        btn.addEventListener('click', function(e){
+          e.stopPropagation();
+          idx = Number(btn.getAttribute('data-tidx') || 0);
+          renderLb();
+        });
+      });
+    }
+
+    function renderLb(){
+      var item = gallery[idx];
+      if(!item) return;
+      var area = GALLERY_AREAS[activeAreaKey] || GALLERY_AREAS.salon;
+      lbImg.src = item.src;
+      lbImg.alt = item.title;
+      if(lbAreaLabel) lbAreaLabel.textContent = area.label;
+      lbCounter.textContent = '· ' + pad2(idx + 1) + ' / ' + pad2(gallery.length);
+      lbTitle.textContent = item.title;
+      lbDesc.textContent = item.desc;
+      if(lbThumbs){
+        lbThumbs.querySelectorAll('.lb-thumb').forEach(function(t, i){
+          var active = (i === idx);
+          t.classList.toggle('active', active);
+          if(active) t.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        });
+      }
+    }
+
+    function openAreaGallery(areaKey, startIdx){
+      var area = GALLERY_AREAS[areaKey] || GALLERY_AREAS.salon;
+      activeAreaKey = areaKey;
+      gallery = area.items.map(function(src, i){
+        return { src: src, title: area.label + ' · Fotoğraf ' + (i + 1), desc: area.desc };
+      });
+      if(!lb || !gallery.length) return;
+      idx = ((startIdx || 0) + gallery.length) % gallery.length;
+      renderThumbs();
+      renderLb();
+      lb.classList.add('open');
+      document.body.style.overflow = 'hidden';
+    }
+    function closeLb(){
+      if(!lb) return;
+      lb.classList.remove('open');
+      document.body.style.overflow = '';
+    }
+    function stepLb(dir){
+      if(!gallery.length) return;
+      idx = (idx + dir + gallery.length) % gallery.length;
+      renderLb();
+    }
+
+    document.querySelectorAll('#galleryAlbums .gal-album').forEach(function(btn){
+      btn.addEventListener('click', function(){
+        openAreaGallery(btn.getAttribute('data-area') || 'salon', 0);
+      });
+    });
+
+    if(document.getElementById('lbClose')) document.getElementById('lbClose').addEventListener('click', closeLb);
+    if(document.getElementById('lbPrev')) document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); stepLb(-1); });
+    if(document.getElementById('lbNext')) document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); stepLb(1); });
+    if(lbThumbs){
+      lbThumbs.addEventListener('wheel', function(e){
+        if(Math.abs(e.deltaY) > Math.abs(e.deltaX)){
+          e.preventDefault();
+          lbThumbs.scrollLeft += e.deltaY;
+        }
+      }, { passive: false });
+    }
+
+    if(lbStage){
+      var sx = 0, sy = 0, drag = false;
+      lbStage.addEventListener('pointerdown', function(e){
+        if(e.target.closest('button')) return;
+        if(e.pointerType === 'mouse' && e.button !== 0) return;
+        drag = true; sx = e.clientX; sy = e.clientY; lbStage.classList.add('dragging');
+      });
+      lbStage.addEventListener('pointerup', function(e){
+        if(!drag) return;
+        drag = false; lbStage.classList.remove('dragging');
+        var dx = e.clientX - sx, dy = e.clientY - sy;
+        if(Math.abs(dx) > 40 && Math.abs(dx) > Math.abs(dy)){ if(dx < 0) stepLb(1); else stepLb(-1); }
+        else if(e.target === lbStage && Math.abs(dx) < 8 && Math.abs(dy) < 8){ closeLb(); }
+      });
+      lbStage.addEventListener('pointercancel', function(){ drag = false; lbStage.classList.remove('dragging'); });
+    }
+    document.addEventListener('keydown', function(e){
+      if(!lb || !lb.classList.contains('open')) return;
+      if(e.key === 'Escape') closeLb();
+      else if(e.key === 'ArrowRight') stepLb(1);
+      else if(e.key === 'ArrowLeft') stepLb(-1);
+    });
+
+    var cards = document.querySelectorAll('#donanim-listesi .feat-card');
+    cards.forEach(function(card){
+      card.addEventListener('click', function(){
+        if(window.innerWidth > 760) return;
+        var wasOpen = card.classList.contains('is-open');
+        cards.forEach(function(c){ c.classList.remove('is-open'); });
+        if(!wasOpen) card.classList.add('is-open');
+      });
+    });
   })();
 
 </script>

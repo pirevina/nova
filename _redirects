@@ -1,14 +1,3 @@
-# Nova Etüt Salonu — Cloudflare Pages Temiz URL (Rewrite) Kuralları
-
-/rehber                                      /rehber.html 200
-/altini-cizmek-neden-ise-yaramiyor           /altini-cizmek-neden-ise-yaramiyor.html 200
-/woop-ve-surec-hedefi-ile-ertelemeyi-yenmek  /woop-ve-surec-hedefi-ile-ertelemeyi-yenmek.html 200
-/evde-neden-odaklanamiyoruz-sinav-kaygisi    /evde-neden-odaklanamiyoruz-sinav-kaygisi.html 200
-/veliler-icin-sinav-surecinde-5-ilke         /veliler-icin-sinav-surecinde-5-ilke.html 200
-
-/kocluk                                      /kocluk.html 200
-/kocluk2                                     /kocluk2.html 200
-/olanaklar                                   /olanaklar.html 200
-/puan-hesaplama                              /puan-hesaplama.html 200
-/ornekbanner                                 /ornekbanner.html 200
-/islam                                       /islam.html 200
+# Cloudflare Pages Pretty URLs otomatik olarak /sayfa -> sayfa.html eşlemesini yapar.
+# Eski /olanaklar bağlantısı ana sayfadaki #imkanlar bölümüne yönlendirilir.
+/olanaklar /#imkanlar 301

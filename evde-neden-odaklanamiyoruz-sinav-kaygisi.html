@@ -37,16 +37,16 @@
 
   <style>
     :root{
-      --bg:#EFE3C2; --bg-raised:#F5EAD0; --fg:#271C14; --muted:#6E5D46;
-      --line:#DBC99A; --teal:#1F6F78; --teal-ink:#F4EFDA; --terracotta:#C1452D; --mustard:#E0A433;
+      --bg:#F4F6FA; --bg-raised:#FFFFFF; --fg:#0B1B36; --muted:#4A5D7A;
+      --line:#D4DFEE; --teal:#1B447E; --teal-ink:#FFFFFF; --terracotta:#B8820E; --mustard:#E8B839; --gold:#E8B839;
       --font-display:'Bricolage Grotesque',system-ui,sans-serif;
       --font-body:'Karla',system-ui,-apple-system,sans-serif;
       color-scheme: light;
     }
     @media (prefers-color-scheme: dark){
       :root:not([data-theme="light"]){
-        --bg:#1E1812; --bg-raised:#2A2219; --fg:#F1E6D2; --muted:#BBA982;
-        --line:#443823; --teal:#4FA6AE; --teal-ink:#102023; --terracotta:#E07058; --mustard:#F0BE5E;
+        --bg:#081428; --bg-raised:#102240; --fg:#F2F6FC; --muted:#A5B6D2;
+        --line:#1F365C; --teal:#5692E0; --teal-ink:#071224; --terracotta:#F0C24B; --mustard:#F0C24B; --gold:#F0C24B;
         color-scheme: dark;
       }
     }
@@ -62,7 +62,7 @@
     .eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terracotta);font-weight:700;margin:0;}
     .eyebrow::before{content:"";width:18px;height:2px;background:var(--mustard);display:inline-block;}
     .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:10px 18px;border-radius:3px;font-weight:700;font-size:.86rem;border:2px solid transparent;cursor:pointer;text-decoration:none;transition:opacity .15s ease;font-family:var(--font-body);}
-    .btn-solid{background:var(--terracotta);color:#FFF6E8;}
+    .btn-solid{background:var(--gold);color:#0B1B36;}
     .btn-solid:hover{opacity:.9;}
     .btn-teal{background:var(--teal);color:var(--teal-ink);}
     .btn-teal:hover{opacity:.9;}
@@ -84,7 +84,7 @@
     #mobileMenu a{padding:10px 4px;text-decoration:none;color:var(--fg);border-top:1px solid var(--line);font-weight:600;}
 
     main{padding:34px 0 72px;}
-    .article-card{background:var(--bg-raised);border:1px solid var(--line);border-radius:10px;padding:clamp(26px, 5vw, 56px);box-shadow:0 12px 34px rgba(39,28,20,.06);}
+    .article-card{background:var(--bg-raised);border:1px solid var(--line);border-radius:10px;padding:clamp(26px, 5vw, 56px);box-shadow:0 12px 34px rgba(11,27,54,.06);}
     .art-inner{max-width:740px;margin:0 auto;}
     h1{font-size:clamp(1.7rem,3.6vw,2.45rem);line-height:1.15;margin:12px 0 16px;}
     .art-lead{font-size:1.1rem;color:var(--muted);margin:0 0 28px;line-height:1.68;padding-bottom:22px;border-bottom:1px solid var(--line);}
@@ -106,12 +106,12 @@
 
     .art-pager{margin-top:30px;padding-top:22px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;}
     .art-pager-nav{display:flex;gap:8px;flex-wrap:wrap;}
-    footer{background:var(--fg);color:#F4EFDA;padding:28px 0;font-size:.86rem;}
+    footer{background:var(--fg);color:#F2F6FC;padding:28px 0;font-size:.86rem;}
     .foot-row{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:14px;}
     .foot-row a{text-decoration:none;opacity:.85;}
     .foot-row a:hover{opacity:1;text-decoration:underline;}
     .foot-sign{margin-top:16px;display:flex;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:wrap;font-size:.78rem;}
-    .kirkyama-sign{display:inline-flex;align-items:center;gap:8px;opacity:.92;color:#F4EFDA;font-size:.82rem;letter-spacing:.02em;text-decoration:none;transition:opacity .15s ease;}
+    .kirkyama-sign{display:inline-flex;align-items:center;gap:8px;opacity:.92;color:#F2F6FC;font-size:.82rem;letter-spacing:.02em;text-decoration:none;transition:opacity .15s ease;}
     .kirkyama-sign:hover{opacity:1;}
     .kirkyama-sign img{height:20px;width:auto;display:block;}
   </style>
@@ -131,7 +131,7 @@
       </a>
       <nav class="links" aria-label="Ana menü">
         <a href="kocluk.html">Eğitim Koçluğu</a>
-        <a href="olanaklar.html">Olanaklar</a>
+        <a href="index.html#imkanlar">İmkanlar</a>
         <a href="index.html#paketler">Üyelikler</a>
         <a href="puan-hesaplama.html">Puan Hesapla</a>
         <a href="rehber.html">Rehber</a>
@@ -146,7 +146,7 @@
       <a href="index.html">Ana Sayfa</a>
       <a href="kocluk.html">Eğitim Koçluğu</a>
       <a href="index.html#hikaye">Hikaye</a>
-      <a href="olanaklar.html">Olanaklar</a>
+      <a href="index.html#imkanlar">İmkanlar</a>
       <a href="index.html#paketler">Üyelikler</a>
       <a href="puan-hesaplama.html">Puan Hesaplama Robotu</a>
       <a href="rehber.html">Çalışma &amp; Sınav Rehberi</a>
@@ -209,7 +209,7 @@
       <div style="display:flex;gap:18px;flex-wrap:wrap;">
         <a href="index.html">Ana Sayfa</a>
         <a href="kocluk.html">Eğitim Koçluğu</a>
-        <a href="olanaklar.html">Olanaklar</a>
+        <a href="index.html#imkanlar">İmkanlar</a>
         <a href="index.html#paketler">Üyelikler</a>
         <a href="puan-hesaplama.html">Puan Hesaplama Robotu</a>
         <a href="rehber.html">Çalışma &amp; Sınav Rehberi</a>
@@ -251,5 +251,6 @@
 })();
 </script>
 <script src="site-sync.js"></script>
+<script src="nova-widgets.js" defer></script>
 </body>
 </html>

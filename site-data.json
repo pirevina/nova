@@ -1,0 +1,414 @@
+{
+  "meta": {
+    "version": 2,
+    "updatedAt": "2026-12-21T01:45:00+03:00",
+    "siteUrl": "https://novaetut.com",
+    "siteName": "Nova Etüt Salonu",
+    "tagline": "Gültepe · Batman"
+  },
+  "hero": {
+    "title": "Batman’da yeni nesil bireysel çalışma alanı.",
+    "lead": "Sessiz ortam, kişiye özel masa ve profesyonel eğitim koçluğu.",
+    "slides": [
+      {
+        "tag": "Nova Etüt Salonu",
+        "sub": "Batman · Gültepe",
+        "title": "Sessiz Ortam, Kişiye Özel Bölmeli Masalar",
+        "text": "Günübirlik kalabalık olmadan, yalnızca düzenli aylık üyelerle korunan gerçek çalışma disiplini.",
+        "ctaText": "Ücretsiz Tanışma Günü",
+        "ctaHref": "#iletisim",
+        "image": "assets/nova-salon-hero.jpg",
+        "imageAlt": "Nova Etüt Salonu gerçek bireysel bölmeli çalışma salonu",
+        "textColor": "#F2F6FC",
+        "scrimClass": "s1",
+        "btnClass": "btn-solid"
+      },
+      {
+        "tag": "Eğitim Koçluğu",
+        "sub": "12 Yıllık Tecrübe",
+        "title": "Kişiye Özel Haftalık Program ve Deneme Analizi",
+        "text": "Birebir koçluk ve düzenli ödev takibiyle YKS, LGS ve KPSS sürecini somut verilerle yönetin.",
+        "ctaText": "Koçluk Sistemini İncele",
+        "ctaHref": "kocluk.html",
+        "image": "assets/WhatsApp Image 2026-12-19 at 18.52.12.jpeg",
+        "imageAlt": "Nova Etüt Salonu birebir eğitim koçluğu ve rehberlik odası",
+        "textColor": "#F2F6FC",
+        "scrimClass": "s2",
+        "btnClass": "btn-solid"
+      },
+      {
+        "tag": "Gültepe · Efa Life",
+        "sub": "Merkezi & Ferah Konum",
+        "title": "Her Masada Priz, Kafeterya ve Mescit Bir Arada",
+        "text": "Aşık Veysel Bulvarı üzerinde kolay ulaşım, izole mola alanı ve uzun saatlere uygun ergonomi.",
+        "ctaText": "İmkanları Gör",
+        "ctaHref": "#imkanlar",
+        "image": "assets/giris (1).jpeg",
+        "imageAlt": "Nova Etüt Salonu Gültepe Efa Life A Blok gerçek dış cephe girişi",
+        "textColor": "#FFFFFF",
+        "scrimClass": "s3",
+        "btnClass": "btn-solid"
+      }
+    ]
+  },
+  "exams": {
+    "eyebrow": "2027 Sınav Takvimi",
+    "items": [
+      {
+        "id": "yks",
+        "pillLabel": "YKS 2027",
+        "target": "2027-06-19T10:15:00+03:00",
+        "label": "19 Haziran 2027 Cumartesi · TYT (AYT/YDT: 20 Haziran 2027)",
+        "calc": "puan-hesaplama.html#yks"
+      },
+      {
+        "id": "lgs",
+        "pillLabel": "LGS 2027",
+        "target": "2027-06-13T09:30:00+03:00",
+        "label": "13 Haziran 2027 Pazar · MEB Merkezî Sınav",
+        "calc": "puan-hesaplama.html#lgs"
+      },
+      {
+        "id": "kpss",
+        "pillLabel": "KPSS 2027",
+        "target": "2027-09-12T10:15:00+03:00",
+        "label": "12 Eylül 2027 Pazar · KPSS A Grubu (GY-GK)",
+        "calc": "puan-hesaplama.html#kpss"
+      },
+      {
+        "id": "ales",
+        "pillLabel": "ALES/1 2027",
+        "target": "2027-04-11T10:15:00+03:00",
+        "label": "11 Nisan 2027 Pazar · ÖSYM ALES/1",
+        "calc": "puan-hesaplama.html#ales"
+      },
+      {
+        "id": "ags",
+        "pillLabel": "MEB-AGS 2027",
+        "target": "2027-07-11T10:15:00+03:00",
+        "label": "11 Temmuz 2027 Pazar · Akademi Giriş Sınavı",
+        "calc": "puan-hesaplama.html#ags"
+      }
+    ]
+  },
+  "story": {
+    "titleLeft": "Bir çalışma salonundan fazlası Nova'da şekillendi",
+    "titleRight": "Düzenli çalışma disiplini arayanlar",
+    "lead": "Nova Etüt Salonu, sınava hazırlanan öğrencilerin evde veya kalabalık alanlarda bulamadığı gerçek sessizliği aramasıyla doğdu. Günübirlik giriş-çıkış olmadan, yalnızca düzenli aylık üyelerle; geniş bölmeli masalar, her masada kişisel priz, kafeterya, mescit ve isteğinize bağlı birebir koçluk desteği sunuyoruz.",
+    "quoteText": "“Denizli'den Batman'a geldim ve iyi ki Nova Etüt Merkezi'ni tercih etmişim diyorum. İlk günden itibaren gördüğüm ilgi, samimiyet ve güler yüz sayesinde kendimi hiç yabancı hissetmedim. Bir öğrenci olarak burada bulunmaktan ve bu güzel ortamın bir parçası olmaktan çok mutluyum. İyi ki Nova!”",
+    "quoteAuthor": "Ecem Polat · Google Haritalar Değerlendirmesi (5,0 / 5) ↗",
+    "quoteUrl": "https://www.google.com/maps/reviews/@37.923709,41.1408624,17z/data=!3m1!4b1!4m6!14m5!1m4!2m3!1sCi9DQUlRQUNvZENodHljRjlvT2tWTmVtMUNlR2h6VEZSTVZuRllaVU5RU1hWeGNGRRAB!2m1!1s0x0:0x4d226417183c36df?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D",
+    "audience": [
+      "YKS / TYT–AYT’ye hazırlananlar",
+      "KPSS ve kurum sınavlarına çalışanlar",
+      "LGS’ye hazırlanan 8. sınıf öğrencileri",
+      "Günübirlik kalabalık yerine düzenli aylık çalışma disiplini arayanlar"
+    ]
+  },
+  "packages": {
+    "title": "İhtiyacınıza uygun üyeliği seçin",
+    "lead": "Ücretler ve güncel masa kontenjanı, salonumuzu yerinde incelediğiniz yüz yüze görüşmede paylaşılmaktadır.",
+    "groups": [
+      {
+        "groupTitle": "A · Deneme Kulübü Programı",
+        "items": [
+          {
+            "name": "Deneme Kulübü Paketi",
+            "description": "YKS, KPSS ve LGS adayları için gerçek sınav düzeninde düzenli deneme sınavları ve sonuç analizi.",
+            "ctaText": "Bilgi al →",
+            "waText": "Merhaba, Nova Etüt Salonu Deneme Kulübü Paketi ve takvimi hakkında bilgi almak istiyorum."
+          }
+        ]
+      },
+      {
+        "groupTitle": "B · Bireysel Çalışma Salonu Üyelikleri",
+        "items": [
+          {
+            "name": "Sabit Masa Üyeliği",
+            "description": "Ay boyunca yalnızca size tahsis edilen kişiye özel geniş bölmeli masa ile yer arama stresi olmadan kesintisiz düzen.",
+            "ctaText": "Kontenjan sor →",
+            "waText": "Merhaba, Nova Etüt Salonu Sabit Masa Üyeliği ve kontenjan bilgisi için görüşme planlamak istiyorum."
+          },
+          {
+            "name": "Aylık Standart Üyelik",
+            "description": "Salı–Pazar 09:00–22:00 arasında salonun uygun bölmeli masalarından düzenli aylık faydalanma.",
+            "ctaText": "Görüşme planla →",
+            "waText": "Merhaba, Nova Etüt Salonu Aylık Standart Üyelik için görüşme planlamak istiyorum."
+          }
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "hoursTitle": "Salı – Pazar, 09:00 – 22:00",
+    "hoursRows": [
+      ["Pazartesi", "Kapalı"],
+      ["Salı – Pazar", "09:00 – 22:00"]
+    ],
+    "addressLines": [
+      "Gültepe Mah. Aşık Veysel Bulvarı,",
+      "Efa Life A Blok Altı, No:49AB",
+      "(Petrol City Arkası · Özmar Yanı)",
+      "72070 Merkez / Batman"
+    ],
+    "addressCopyText": "Gültepe Mah. Aşık Veysel Bulvarı, Efa Life A Blok Altı (Petrol City Arkası - Özmar Yanı), No:49AB, 72070 Merkez / Batman",
+    "transitText": "Şehrin en işlek bölgelerinden bir minibüs veya otobüs uzaklığında. Sessiz, sakin bir çalışma alanına Beyaz, Mor, Sarı minibüsler veya 1A ve 1B otobüsleriyle gelebilirsiniz.",
+    "phoneDisplay": "0544 641 21 72",
+    "phoneRaw": "05446412172",
+    "whatsapp": "905446412172",
+    "googleMapsUrl": "https://www.google.com/maps/place/Nova+Et%C3%BCt+Salonu/@37.923709,41.1408624,17z/data=!3m1!4b1!4m6!3m5!1s0x400b47c8423adc7f:0x4d226417183c36df!8m2!3d37.923709!4d41.1408624!16s%2Fg%2F11z_y91cr1",
+    "instagramHandle": "@nova.etutmerkezi",
+    "instagramUrl": "https://www.instagram.com/nova.etutmerkezi/"
+  },
+  "faqs": [
+    {
+      "q": "Pazartesi günleri açık mısınız?",
+      "a": "Hayır, salonumuz Pazartesi günleri kapalıdır. Salı–Pazar 09:00–22:00 saatleri arasında hizmet veriyoruz."
+    },
+    {
+      "q": "Aylık Standart Üyelik ile Sabit Masa Üyeliği arasındaki fark nedir?",
+      "a": "Aylık Standart Üyelikte salonun uygun çalışma masalarını ay boyunca kullanabilirsiniz. Sabit Masa Üyeliğinde ise ay boyunca yalnızca size ayrılmış tek bir kişisel masa tahsis edilir."
+    },
+    {
+      "q": "Günlük veya haftalık giriş yapabiliyor muyuz?",
+      "a": "Hayır. Salonumuzun sessizliğini ve odaklanma düzenini koruyabilmek için günübirlik giriş almıyor, yalnızca düzenli aylık üyelerle çalışıyoruz."
+    },
+    {
+      "q": "Sadece çalışma salonuna kayıt olabilir miyim, koçluk zorunlu mu?",
+      "a": "Koçluk ve deneme kulübü tamamen opsiyoneldir. Dilerseniz yalnızca Aylık Standart veya Sabit Masa üyeliği ile bireysel çalışma salonumuzdan faydalanabilirsiniz."
+    },
+    {
+      "q": "Kayıt olmadan önce gelip salonu ve masaları görebilir miyiz?",
+      "a": "Elbette. Öğrencilerimizin ve velilerimizin karar vermeden önce masaları, priz düzenini, kafeterya ve mescit alanlarını yerinde görmesini özellikle öneriyoruz. WhatsApp veya telefonla iletişime geçerek görüşme saati belirleyebilirsiniz."
+    }
+  ],
+  "gallery": [
+    {
+      "id": "gal-salon-1",
+      "src": "assets/calisma salonu (11).jpeg",
+      "alt": "Nova Etüt Salonu geniş bölmeli bireysel çalışma masaları",
+      "badge": "01 · Çalışma Salonu",
+      "title": "Bireysel Bölmeli Çalışma Alanı",
+      "desc": "Geniş bölmeli masalar, ergonomik fileli sandalyeler ve her masada kişisel priz.",
+      "layout": "wide",
+      "showInGrid": true
+    },
+    {
+      "id": "gal-salon-2",
+      "src": "assets/calisma salonu (5).jpeg",
+      "alt": "Nova Etüt Salonu odaklanma atmosferi",
+      "badge": "Çalışma Salonu",
+      "title": "Çalışma Salonu · Odaklanma Atmosferi",
+      "desc": "Bölmeli kişisel masalar ve denetimli sessizlik içinde verimli çalışma düzeni.",
+      "layout": "third",
+      "showInGrid": false
+    },
+    {
+      "id": "gal-salon-detay",
+      "src": "assets/calisma salonu (8).jpeg",
+      "alt": "Nova Etüt Salonu kişisel prizli geniş bölmeli çalışma masaları",
+      "badge": "04 · Masa & Priz Detayı",
+      "title": "Bölmeli Masa & Kişisel Priz",
+      "desc": "Her çalışma kabininde doğrudan priz, yan mahremiyet paneli ve fileli sandalye.",
+      "layout": "third",
+      "showInGrid": true
+    },
+    {
+      "id": "gal-kafeterya-2",
+      "src": "assets/kafeterya (5).jpeg",
+      "alt": "Nova Etüt Salonu kafeterya ve mola alanı",
+      "badge": "02 · Mola Alanı",
+      "title": "Kafeterya & Dinlenme",
+      "desc": "Çalışma alanının sessizliğini korumak için izole edilmiş mola bölümü.",
+      "layout": "side",
+      "showInGrid": true
+    },
+    {
+      "id": "gal-kafeterya-1",
+      "src": "assets/kafeterya (1).jpeg",
+      "alt": "Nova Etüt Salonu kafeterya oturma düzeni",
+      "badge": "Mola Alanı",
+      "title": "Kafeterya & Dinlenme Alanı",
+      "desc": "Mola saatlerinde dinlenebileceğiniz ayrı oturma düzeni.",
+      "layout": "third",
+      "showInGrid": false
+    },
+    {
+      "id": "gal-koc",
+      "src": "assets/WhatsApp Image 2026-12-19 at 18.52.12.jpeg",
+      "alt": "Nova Etüt Salonu birebir koçluk ve karşılama alanı",
+      "badge": "03 · Opsiyonel Destek",
+      "title": "Rehberlik & Koçluk Alanı",
+      "desc": "Haftalık program ve deneme analizi görüşmeleri için ayrı alan.",
+      "layout": "third",
+      "showInGrid": true
+    },
+    {
+      "id": "gal-giris",
+      "src": "assets/giris (1).jpeg",
+      "alt": "Nova Etüt Salonu Gültepe Efa Life A Blok gerçek dış cephe ve giriş",
+      "badge": "05 · Dış Cephe & Konum",
+      "title": "Gültepe · Efa Life A Blok",
+      "desc": "Aşık Veysel Bulvarı üzerinde doğrudan erişilebilir merkezi giriş.",
+      "layout": "third",
+      "showInGrid": true
+    }
+  ],
+  "guides": [
+    {
+      "slug": "altini-cizmek-neden-ise-yaramiyor",
+      "categoryKey": "ogrenme",
+      "categoryLabel": "Öğrenme Bilimi",
+      "readTime": "5 dk okuma",
+      "title": "Altını Çizmek Neden İşe Yaramıyor? Bilimin Kanıtladığı 4 Çalışma Yöntemi",
+      "summary": "Defteri üç kez okuyup renkli kalemle çizmek size konuyu bildiğinizi hissettirir; ama sınavda kalem durur. “Yetkinlik yanılsaması” tuzağını nasıl aşarsınız?",
+      "tags": ["Aktif Hatırlama", "Aralıklı Tekrar", "YKS · KPSS · LGS"],
+      "isStaticBuilt": true,
+      "lead": "Amerikan Psikoloji Derneği (APS) bünyesinde yapılan en kapsamlı öğrenme meta-analizinde (Dunlosky ve ark.), öğrencilerin en sık kullandığı üç yöntem — tekrar okuma, altını çizme ve özet çıkarma — verimlilik sıralamasında en alt sırada yer aldı.",
+      "sections": [],
+      "calloutTitle": "Nova Etüt’te Pratik Uygulama",
+      "calloutText": "Haftalık koçluk planlarımızda konuları tek seferlik “bitti” işaretiyle kapatmıyoruz; her hafta geriye dönük aralıklı tekrar blokları ve deneme analiziyle gerçek kalıcılığı ölçüyoruz.",
+      "references": []
+    },
+    {
+      "slug": "woop-ve-surec-hedefi-ile-ertelemeyi-yenmek",
+      "categoryKey": "hedef",
+      "categoryLabel": "Hedef & Planlama",
+      "readTime": "4 dk okuma",
+      "title": "Sadece Hayal Kurmak Enerjiyi Düşürür: WOOP ve Süreç Hedefi ile Ertelemeyi Yenmek",
+      "summary": "“Bu yıl kesin kazanacağım” demek neden masaya oturmaya yetmiyor? New York ve Hamburg Üniversitelerinde geliştirilen WOOP protokolü ertelemeyi nasıl çözer?",
+      "tags": ["WOOP Yöntemi", "Erteleme", "Süreç Hedefi"],
+      "isStaticBuilt": true,
+      "lead": "",
+      "sections": [],
+      "calloutTitle": "",
+      "calloutText": "",
+      "references": []
+    },
+    {
+      "slug": "evde-neden-odaklanamiyoruz-sinav-kaygisi",
+      "categoryKey": "psikoloji",
+      "categoryLabel": "Sınav Psikolojisi",
+      "readTime": "4 dk okuma",
+      "title": "Evde Neden Odaklanamıyoruz? Çalışma Mekânı Sınırı ve Sınav Kaygısını Yönetmek",
+      "summary": "Aynı odada hem uyuyup hem ders çalışmaya çalışmak beyni nasıl yorar? İngiltere, Fransa ve Almanya sınav psikolojisi rehberlerinden somut çözümler.",
+      "tags": ["Mekân Sınırı", "Sınav Kaygısı", "Uyku & Bellek"],
+      "isStaticBuilt": true,
+      "lead": "",
+      "sections": [],
+      "calloutTitle": "",
+      "calloutText": "",
+      "references": []
+    },
+    {
+      "slug": "veliler-icin-sinav-surecinde-5-ilke",
+      "categoryKey": "veli",
+      "categoryLabel": "Veli Rehberi",
+      "readTime": "4 dk okuma",
+      "title": "Sınava Hazırlanan Gence Baskı Değil, Sistem Kurmak: Veliler İçin 5 Somut İlke",
+      "summary": "“Bugün kaç soru çözdün?” sorusu iyi niyetlidir ama çoğu evde iletişimi kilitler. Veliler sınav sürecinde nasıl gerçek ve sakin destek olabilir?",
+      "tags": ["YKS & LGS Velileri", "İletişim", "Koçluk Sistemi"],
+      "isStaticBuilt": true,
+      "lead": "",
+      "sections": [],
+      "calloutTitle": "",
+      "calloutText": "",
+      "references": []
+    },
+    {
+      "slug": "nasil-ders-calisilir-lgs-ogrencileri-icin-odakli-ve-surdurulebilir-rehber",
+      "categoryKey": "ogrenme",
+      "categoryLabel": "Öğrenme Bilimi",
+      "readTime": "4 dk okuma",
+      "title": "Nasıl Ders Çalışılır? LGS Öğrencileri İçin Odaklı ve Sürdürülebilir Rehber",
+      "summary": "LGS öğrencileri için 50-10 blok çalışma, aktif konu tekrarı, branş stratejileri, yanlış defteri ve deneme analiziyle netleri kalıcı artıran rehber.",
+      "tags": ["LGS", "Çalışma Stratejisi"],
+      "isStaticBuilt": true,
+      "lead": "LGS hazırlığında fark yaratan şey, saatlerce sayfa çevirmek değil okuduğunu doğru yorumlamak, dikkat hatalarını azaltmak ve okul müfredatını koparmadan tekrar etmektir. Kısa ve düzenli bloklarla kurulan bir sistem, hem sınav stresini düşürür hem de netleri kalıcı olarak yukarı taşır.",
+      "sections": [
+        {
+          "heading": "Blok Çalışma ve Dikkat Yönetimi",
+          "paragraphs": [
+            "8. sınıfta ders temposunu korumanın en pratik yolu günü 50 dakika odak + 10 dakika mola gibi net dilimlere bölmektir.\n• Mola gerçekten dinlendirsin: Molada kısa video akışlarına girmek zihni yorar. Su içmek, ayağa kalkmak veya pencereden uzağa bakmak yeni bloğa daha temiz başlamanızı sağlar.\n• Masayı sadeleştirin: Yalnızca o an çalışacağınız dersin kaynağı, kalem ve defteri masada kalsın. Telefonu başka odada ya da kapalı bir kutuda tutmak odak süresini belirgin şekilde artırır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "LGS Odaklı Konu Çalışması",
+          "paragraphs": [
+            "LGS'de ezberden çok kavram ilişkisi ve uygulama istenir. Konu çalışmasını pasif okumaktan çıkarın:\n• Kapat-anlat tekniği: Bir konuyu bitirdikten sonra kitabı kapatıp kendi cümlelerinizle özetleyin. Tıkandığınız yer, gerçek eksiğinizdir.\n• Temelden yeni nesile geçiş: Önce kazanımı pekiştiren temel sorular çözün, ardından tablo-grafik ve uzun paragraf içeren yeni nesil sorulara geçin.\n• Formül ve kural kartları: Matematik formüllerini, fen kavramlarını ve Türkçe dil bilgisi püf noktalarını tek sayfalık özetlerde toplayın."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Yanlış Defteri ve Deneme Analizi",
+          "paragraphs": [
+            "Net artışının en kestirme yolu yeni soru bankası yığmak değil, aynı hatayı tekrarlamamaktır.\n• Her yanlışı yazmayın: Sadece gerçekten çözemediğiniz ya da şans eseri doğru yaptığınız soruların \"nerede takıldım?\" notunu tutun.\n• Haftalık geri dönüş: Haftada bir gün biriken yanlışları yeniden çözün. Üst üste iki kez doğru yaptığınız soruyu defterden eleyin.\n• Deneme karnesini parçalayın: Toplam puana değil; hangi soru tipinde süre kaybettiğinize ve hangi kazanımda boş bıraktığınıza bakın."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Tekrar Takvimi ve Uyku Dengesi",
+          "paragraphs": [
+            "Yeni konular ilerledikçe ilk dönem konularının silinmesi normaldir. Günlük plana 15–25 dakikalık sabit tekrar eklemek, denemelerdeki sürpriz düşüşleri engeller. Uyku düzenini korumak da en az soru çözmek kadar önemlidir; uykusuzluk LGS'de doğrudan okuma hızını ve dikkati düşürür."
+          ],
+          "bullets": []
+        }
+      ],
+      "calloutTitle": "Nova Etüt’te Pratik Uygulama",
+      "calloutText": "Nova Etüt Salonu’nda çalışma düzeni 50 dakika kapalı kapı odak ve 10 dakika mola bloklarıyla ilerler; telefon ve dikkat dağıtıcılar seans başında kenara alınır. Her gün 10:00–22:00 saatleri arasındaki sessiz ortamda yanlış defteri ve düzenli tekrar alışkanlığını birlikte oturtabilirsiniz.",
+      "references": []
+    },
+    {
+      "slug": "yks-de-net-artiran-calisma-sistemi-tyt-ve-ayt-icin-3-dakikalik-rehber",
+      "categoryKey": "ogrenme",
+      "categoryLabel": "Öğrenme Bilimi",
+      "readTime": "4 dk okuma",
+      "title": "YKS’de Net Artıran Çalışma Sistemi: TYT ve AYT İçin 3 Dakikalık Rehber",
+      "summary": "YKS hazırlığında TYT hızı ile AYT derinliğini dengeleyen, deneme analizi ve aralıklı tekrara dayalı 3 dakikalık çalışma rehberi.",
+      "tags": ["YKS", "Çalışma Stratejisi"],
+      "isStaticBuilt": true,
+      "lead": "YKS sürecini LGS’den ayıran en kritik fark, tek bir sınav mantığıyla değil birbirini tamamlayan iki ayrı katmanla ilerlemektir: hız ve yorum isteyen TYT ile derin bilgi ve çözüm gücü gerektiren AYT.",
+      "sections": [
+        {
+          "heading": "1. Temel Yaklaşım",
+          "paragraphs": [
+            "YKS hazırlığında netleri kalıcı biçimde yükselten şey, rastgele saatler biriktirmek değil; TYT ve AYT’nin doğasına uygun bir ritim kurmaktır. İlk dönem konularını bitirmeye odaklanırken eski üniteleri bırakmamak, sınava kadar elinizdeki en güçlü avantajdır."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "TYT ve AYT’yi Aynı Sepete Atmayın",
+          "paragraphs": [
+            "• TYT tarafında okuma hızı, çeldirici eleme ve süre yönetimi belirleyicidir. Rutin paragraf ve problem blokları günün erken saatlerinde daha verimli akar.\n• AYT tarafında ise \"tanıdık gelmek\" yetmez; formülü, ispat mantığını ve istisnaları kalem oynatarak hatırlamanız gerekir. Konu biter bitmez seviye atlayan testlere geçin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Zamanı Kırılgan Olmayan Bloklarla Yönetin",
+          "paragraphs": [
+            "• Tek oturuşta saatlerce ekran veya kitap başında kalmak zihinsel yorgunluğu artırır. 50 dakika odak + 10 dakika mola düzenini günün ana iskeleti yapın.\n• Molalarda bildirim akışına girmek yerine ayağa kalkmak, su içmek veya kısa bir nefes aralığı vermek bir sonraki bloğun başlangıç hızını korur."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Deneme Analizini \"Puan Bakma\" Seansına Dönüştürmeyin",
+          "paragraphs": [
+            "• Deneme bittiğinde toplam nete bakıp kapatmak gelişimi yavaşlatır. Her denemeden sonra soruları şu üç grupta ayırın: bilgi eksiği, işlem/okuma hatası ve süre tuzağı.\n• Yanlış defterine her soruyu değil, tekrar karşılaştığınızda sizi durduracak kalıpları yazın. Hafta sonu bu defteri kapatıp yeniden çözmeden yeni deneme yükü bindirmeyin."
+          ],
+          "bullets": []
+        },
+        {
+          "heading": "Unutma Eğrisini Haftalık Tekrarlarla Kırın",
+          "paragraphs": [
+            "• Yeni başlıklar açıldıkça ilk konuların silinmesi doğaldır. Günlük plana 20–30 dakikalık sabit bir tekrar cebi ekleyin.\n• Haftanın bir gününü tamamen \"tamamlama ve onarım\" bloğuna ayırmak, denemelerdeki dalgalanmayı azaltır."
+          ],
+          "bullets": []
+        }
+      ],
+      "calloutTitle": "Nova Etüt’te Pratik Uygulama",
+      "calloutText": "Nova Etüt Salonu’nda 10:00–22:00 arası 50 dakikalık kapalı kapı odak seansları ve düzenli mola akışıyla TYT-AYT temposunu bölebilirsiniz. Telefonu seans dışında tutmak ve deneme sonrası yanlışları aynı gün masada ayıklamak en hızlı net kazancını sağlar.",
+      "references": []
+    }
+  ]
+}

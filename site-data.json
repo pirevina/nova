@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "updatedAt": "2026-12-25T10:40:00+03:00",
+    "updatedAt": "2026-12-25T08:02:42.412Z",
     "siteUrl": "https://batmannovaetut.com",
     "siteName": "Nova Etüt Salonu",
     "tagline": "Gültepe · Batman"
@@ -85,8 +85,8 @@
       {
         "id": "ags",
         "pillLabel": "MEB-AGS 2027",
-        "target": "2027-07-11T10:15:00+03:00",
-        "label": "11 Temmuz 2027 Pazar · Akademi Giriş Sınavı",
+        "target": "2027-05-08T10:15:00+03:00",
+        "label": "08 Mayıs 2027 Cumartesi · Akademi Giriş Sınavı",
         "calc": "puan-hesaplama.html#ags"
       }
     ]
@@ -142,8 +142,14 @@
   "contact": {
     "hoursTitle": "Salı – Pazar, 09:00 – 22:00",
     "hoursRows": [
-      ["Pazartesi", "Kapalı"],
-      ["Salı – Pazar", "09:00 – 22:00"]
+      [
+        "Pazartesi",
+        "Kapalı"
+      ],
+      [
+        "Salı – Pazar",
+        "09:00 – 22:00"
+      ]
     ],
     "addressLines": [
       "Gültepe Mah. Aşık Veysel Bulvarı,",
@@ -262,7 +268,11 @@
       "readTime": "5 dk okuma",
       "title": "Altını Çizmek Neden İşe Yaramıyor? Bilimin Kanıtladığı 4 Çalışma Yöntemi",
       "summary": "Defteri üç kez okuyup renkli kalemle çizmek size konuyu bildiğinizi hissettirir; ama sınavda kalem durur. “Yetkinlik yanılsaması” tuzağını nasıl aşarsınız?",
-      "tags": ["Aktif Hatırlama", "Aralıklı Tekrar", "YKS · KPSS · LGS"],
+      "tags": [
+        "Aktif Hatırlama",
+        "Aralıklı Tekrar",
+        "YKS · KPSS · LGS"
+      ],
       "isStaticBuilt": true,
       "lead": "Amerikan Psikoloji Derneği (APS) bünyesinde yapılan en kapsamlı öğrenme meta-analizinde (Dunlosky ve ark.), öğrencilerin en sık kullandığı üç yöntem — tekrar okuma, altını çizme ve özet çıkarma — verimlilik sıralamasında en alt sırada yer aldı.",
       "sections": [],
@@ -277,7 +287,11 @@
       "readTime": "4 dk okuma",
       "title": "Sadece Hayal Kurmak Enerjiyi Düşürür: WOOP ve Süreç Hedefi ile Ertelemeyi Yenmek",
       "summary": "“Bu yıl kesin kazanacağım” demek neden masaya oturmaya yetmiyor? New York ve Hamburg Üniversitelerinde geliştirilen WOOP protokolü ertelemeyi nasıl çözer?",
-      "tags": ["WOOP Yöntemi", "Erteleme", "Süreç Hedefi"],
+      "tags": [
+        "WOOP Yöntemi",
+        "Erteleme",
+        "Süreç Hedefi"
+      ],
       "isStaticBuilt": true,
       "lead": "",
       "sections": [],
@@ -292,7 +306,11 @@
       "readTime": "4 dk okuma",
       "title": "Evde Neden Odaklanamıyoruz? Çalışma Mekânı Sınırı ve Sınav Kaygısını Yönetmek",
       "summary": "Aynı odada hem uyuyup hem ders çalışmaya çalışmak beyni nasıl yorar? İngiltere, Fransa ve Almanya sınav psikolojisi rehberlerinden somut çözümler.",
-      "tags": ["Mekân Sınırı", "Sınav Kaygısı", "Uyku & Bellek"],
+      "tags": [
+        "Mekân Sınırı",
+        "Sınav Kaygısı",
+        "Uyku & Bellek"
+      ],
       "isStaticBuilt": true,
       "lead": "",
       "sections": [],
@@ -307,7 +325,11 @@
       "readTime": "4 dk okuma",
       "title": "Sınava Hazırlanan Gence Baskı Değil, Sistem Kurmak: Veliler İçin 5 Somut İlke",
       "summary": "“Bugün kaç soru çözdün?” sorusu iyi niyetlidir ama çoğu evde iletişimi kilitler. Veliler sınav sürecinde nasıl gerçek ve sakin destek olabilir?",
-      "tags": ["YKS & LGS Velileri", "İletişim", "Koçluk Sistemi"],
+      "tags": [
+        "YKS & LGS Velileri",
+        "İletişim",
+        "Koçluk Sistemi"
+      ],
       "isStaticBuilt": true,
       "lead": "",
       "sections": [],
@@ -322,7 +344,10 @@
       "readTime": "4 dk okuma",
       "title": "Nasıl Ders Çalışılır? LGS Öğrencileri İçin Odaklı ve Sürdürülebilir Rehber",
       "summary": "LGS öğrencileri için 50-10 blok çalışma, aktif konu tekrarı, branş stratejileri, yanlış defteri ve deneme analiziyle netleri kalıcı artıran rehber.",
-      "tags": ["LGS", "Çalışma Stratejisi"],
+      "tags": [
+        "LGS",
+        "Çalışma Stratejisi"
+      ],
       "isStaticBuilt": true,
       "lead": "LGS hazırlığında fark yaratan şey, saatlerce sayfa çevirmek değil okuduğunu doğru yorumlamak, dikkat hatalarını azaltmak ve okul müfredatını koparmadan tekrar etmektir. Kısa ve düzenli bloklarla kurulan bir sistem, hem sınav stresini düşürür hem de netleri kalıcı olarak yukarı taşır.",
       "sections": [
@@ -366,7 +391,10 @@
       "readTime": "4 dk okuma",
       "title": "YKS’de Net Artıran Çalışma Sistemi: TYT ve AYT İçin 3 Dakikalık Rehber",
       "summary": "YKS hazırlığında TYT hızı ile AYT derinliğini dengeleyen, deneme analizi ve aralıklı tekrara dayalı 3 dakikalık çalışma rehberi.",
-      "tags": ["YKS", "Çalışma Stratejisi"],
+      "tags": [
+        "YKS",
+        "Çalışma Stratejisi"
+      ],
       "isStaticBuilt": true,
       "lead": "YKS sürecini LGS’den ayıran en kritik fark, tek bir sınav mantığıyla değil birbirini tamamlayan iki ayrı katmanla ilerlemektir: hız ve yorum isteyen TYT ile derin bilgi ve çözüm gücü gerektiren AYT.",
       "sections": [

@@ -1,0 +1,3 @@
+# Cloudflare Pages Pretty URLs otomatik olarak /sayfa -> sayfa.html eşlemesini yapar.
+# Eski /olanaklar bağlantısı ana sayfadaki #imkanlar bölümüne yönlendirilir.
+/olanaklar /#imkanlar 301

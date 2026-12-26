@@ -1,7 +1,7 @@
 {
   "meta": {
     "version": 2,
-    "updatedAt": "2026-12-25T08:02:42.412Z",
+    "updatedAt": "2026-12-26T11:57:32.106Z",
     "siteUrl": "https://batmannovaetut.com",
     "siteName": "Nova Etüt Salonu",
     "tagline": "Gültepe · Batman"
@@ -189,6 +189,26 @@
     }
   ],
   "gallery": [
+    {
+      "id": "gal-1798285955624-1",
+      "src": "assets/uploads/img-6769-1798285955624.jpg",
+      "alt": "Nova Etüt Salonu yeni fotoğraf",
+      "badge": "04 · Opsiyonel Destek",
+      "title": "Rehberlik & Koçluk Alanı",
+      "desc": "Haftalık program ve deneme analizi görüşmeleri için ayrı alan.",
+      "layout": "third",
+      "showInGrid": true
+    },
+    {
+      "id": "gal-1798285955437-0",
+      "src": "assets/uploads/img-6770-1798285955437.jpg",
+      "alt": "Nova Etüt Salonu yeni fotoğraf",
+      "badge": "05 · Opsiyonel Destek",
+      "title": "Rehberlik & Koçluk Alanı",
+      "desc": "Haftalık program ve deneme analizi görüşmeleri için ayrı alan.",
+      "layout": "third",
+      "showInGrid": true
+    },
     {
       "id": "gal-salon-1",
       "src": "assets/calisma salonu (11).jpeg",
